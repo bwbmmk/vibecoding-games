@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { assemble, sha256 } from './lib/build-core.mjs';
+const root=path.resolve(import.meta.dirname,'..'), checks=[];
+function test(name,fn){fn();checks.push(name);console.log('PASS '+name);}
+const strip = html => html.replace(/<!-- build:[^>]* -->\r?\n?/g,'');
+const fixed={timestamp:'2026-10-27T00:00:00.000Z'};
+test('same inputs and timestamp produce byte-identical final artifact',()=>{const a=assemble(root,fixed),b=assemble(root,fixed);assert.equal(a.html,b.html);assert.equal(a.manifest.artifactSha256,b.manifest.artifactSha256)});
+test('current complete artifact matches its configured source modules',()=>{const a=assemble(root,{metadata:false});assert.equal(a.html,strip(fs.readFileSync(path.join(root,'outputs/横版射击Demo.html'),'utf8')))});
+test('content and final hash meanings are independently correct',()=>{const a=assemble(root,fixed);assert.equal(a.manifest.contentSha256,sha256(a.content));assert.equal(a.manifest.artifactSha256,sha256(a.html));assert.notEqual(a.manifest.contentSha256,a.manifest.artifactSha256);assert.ok(a.html.includes('sha256:'+a.manifest.contentSha256.slice(0,12)))});
+test('changing metadata timestamp changes only final hash',()=>{const a=assemble(root,fixed),b=assemble(root,{timestamp:'2026-10-28T00:00:00.000Z'});assert.equal(a.manifest.contentSha256,b.manifest.contentSha256);assert.notEqual(a.manifest.artifactSha256,b.manifest.artifactSha256)});
+test('configuration timestamp is stable by default',()=>{const a=assemble(root),b=assemble(root);assert.equal(a.html,b.html)});
+test('production extraction refuses existing source and leaves it unchanged',()=>{const before=sha256(fs.readFileSync(path.join(root,'src/game.js'))),r=spawnSync(process.execPath,['tools/extract-current.mjs'],{cwd:root,encoding:'utf8'});assert.notEqual(r.status,0);assert.match(r.stderr,/destination already contains/);assert.equal(sha256(fs.readFileSync(path.join(root,'src/game.js'))),before)});
+test('snapshot extraction restores original UTF-8 bytes including original metadata',()=>{const dir=path.join(root,'review/phase0-baseline-v010/extracted'),original=fs.readFileSync(path.join(root,'review/phase0-baseline-v010/original.html')),roundtrip=fs.readFileSync(path.join(dir,'index.template.html'),'utf8').replace('__STYLE__',()=>fs.readFileSync(path.join(dir,'styles.css'),'utf8')).replace('__SCRIPT__',()=>fs.readFileSync(path.join(dir,'game.js'),'utf8'));assert.deepEqual(Buffer.from(roundtrip),original)});
+test('storage precedes the single boot entry and legacy builder is not called',()=>{const a=assemble(root);assert.deepEqual(a.manifest.modules,['src/runtime.js','src/combat-context.js','src/presentation/audio.js','src/presentation/scene.js','src/presentation/combat-polish.js','src/presentation/handling.js','src/presentation/sky-rooms.js','src/game.js','src/rogue2.js','src/rogue/boons.js','src/rogue/modifiers.js','src/rogue/run.js','src/rogue/campaign-market.js','src/rogue/rewards.js','src/rogue/shop.js','src/rogue/inventory.js','src/ui/run-screens.js','src/ui/hub.js','src/rogue/save-v4.js','src/boot.js']);assert.ok(a.html.lastIndexOf('loadSave();')>a.html.indexOf('function exMigrateV4'));assert.equal((a.html.match(/loadSettings\(\);\s*loadSave\(\);/g)||[]).length,1);assert.doesNotMatch(fs.readFileSync(path.join(root,'tools/build.mjs'),'utf8'),/build-v090|exec|spawn/)});
+test('invalid timestamp and unknown CLI flags fail before writing production',()=>{assert.throws(()=>assemble(root,{timestamp:'not-a-date'}),/Invalid/);const before=sha256(fs.readFileSync(path.join(root,'outputs/横版射击Demo.html')));const r=spawnSync(process.execPath,['tools/build.mjs','--invalid-option'],{cwd:root,encoding:'utf8'});assert.notEqual(r.status,0);assert.equal(sha256(fs.readFileSync(path.join(root,'outputs/横版射击Demo.html'))),before)});
+test('a mutating test saves its failure evidence and stops later tests in an isolated fixture',()=>{
+ const destination=path.join(root,'review/archived-fixtures');
+ fs.mkdirSync(destination,{recursive:true});
+ const fixture=fs.mkdtempSync(path.join(destination,'verify-runner-fixture-'));
+ for(const dir of ['tools/lib','work','outputs'])fs.mkdirSync(path.join(fixture,dir),{recursive:true});
+ fs.copyFileSync(path.join(root,'tools/verify-all.mjs'),path.join(fixture,'tools/verify-all.mjs'));
+ fs.copyFileSync(path.join(root,'tools/lib/build-core.mjs'),path.join(fixture,'tools/lib/build-core.mjs'));
+ fs.writeFileSync(path.join(fixture,'outputs/横版射击Demo.html'),'fixture-original');
+ fs.writeFileSync(path.join(fixture,'work/verify-a-mutate.cjs'),"require('node:fs').writeFileSync('outputs/横版射击Demo.html','fixture-changed')");
+ fs.writeFileSync(path.join(fixture,'work/verify-z-later.cjs'),"require('node:fs').writeFileSync('should-not-run.txt','ran')");
+ const r=spawnSync(process.execPath,['tools/verify-all.mjs'],{cwd:fixture,encoding:'utf8'});
+ assert.notEqual(r.status,0);const report=JSON.parse(fs.readFileSync(path.join(fixture,'review/verify-latest.json'),'utf8'));
+ assert.equal(report.results.length,1);assert.equal(report.results[0].artifactUnchanged,false);assert.equal(report.artifactChanges.length,1);assert.equal(fs.existsSync(path.join(fixture,'should-not-run.txt')),false);
+});
+console.log(checks.length+' engineering checks passed');

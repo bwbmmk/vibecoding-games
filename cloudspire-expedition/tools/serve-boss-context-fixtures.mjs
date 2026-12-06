@@ -1,0 +1,13 @@
+// Explicit isolated encounter controls. Never shipped; no natural-run claim.
+import fs from 'node:fs';
+import http from 'node:http';
+import {createRequire} from 'node:module';
+const {makeGame}=createRequire(import.meta.url)('../work/harness-v050.cjs');
+const bosses=makeGame().run('BOSS_ARCHETYPES.map(b=>({id:b.id,name:b.name}))');
+const controls=`<aside style="position:fixed;left:4px;top:4px;z-index:100000;background:#102637ed;color:#eff6ee;padding:6px;border:1px solid #8bb5bb;font:14px system-ui"><b>QA Boss/地形隔离场 · 无敌靶，不是自然通关</b><label>Boss<select id="qa-boss-id">${bosses.map(b=>`<option value="${b.id}">${b.name}</option>`).join('')}</select></label><label>地形<select id="qa-boss-terrain"><option value="0">工厂 0</option><option value="4">熔岩 4</option><option value="8">浮空 8</option></select></label><label>幕<select id="qa-boss-tier"><option>1</option><option>2</option><option>3</option></select></label><button id="qa-boss-enter">进入验证竞技场</button><button id="qa-boss-low">进入低血量机制</button><p id="qa-boss-readout" role="status"></p></aside><script>
+let qaBossLastWarn=null;
+document.getElementById('qa-boss-enter').onclick=()=>{const terrain=Number(document.getElementById('qa-boss-terrain').value),tier=Number(document.getElementById('qa-boss-tier').value),id=document.getElementById('qa-boss-id').value;EX_RUN=null;setCombatStage({levelId:terrain,tier,kind:'boss',bossId:id},EX_DIFFS.standard,tier*3-1);begin(terrain);enemies=[];hazards=[];pickups=[];checkpoints=[];rogueDirector.waves=[];rogueDirector.warnings=[];const a=archetypeArena();boss.x=(a.min+a.max)/2;boss.y=a.ground-boss.h;player.x=Math.max(a.min+20,boss.x-180);player.y=a.ground-player.h;player.ground=true;player.stand=a.p;player.inv=999;cam=Math.max(0,player.x-110);boss.active=true;boss.timer=.1;qaBossLastWarn=null;};
+document.getElementById('qa-boss-low').onclick=()=>{if(boss&&!boss.dead)boss.hp=boss.max*.2};
+setInterval(()=>{if(!combatStageContext)return;if(bossArchetype.action)qaBossLastWarn=bossArchetype.action.warn;const p=pressure04State();document.getElementById('qa-boss-readout').textContent=JSON.stringify({boss:bossArchetype.id,terrain:levelIndex,tier:combatStageContext.tier,hp:boss.max,warn:qaBossLastWarn,secondary:p.config.secondaryStyle,count:p.config.secondaryCount,phase:bossArchetype.phase,commits:bossArchetype.stats.commits,stage:bossArchetype.stage});},200);
+</script>`;
+http.createServer((req,res)=>{res.setHeader('Content-Type','text/html; charset=utf-8');res.setHeader('Cache-Control','no-store');res.end(fs.readFileSync(new URL('../outputs/横版射击Demo.html',import.meta.url),'utf8').replace('</body>',controls+'</body>'));}).listen(8815,'127.0.0.1',()=>console.log('Boss context QA http://127.0.0.1:8815/'));

@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-27",
+  "artifactSha256": "17fd85efe52ceeb0f9f18715a7853da17250805032b40b25c70a77f73928875a",
+  "storageGroups": 19,
+  "secondaryVariants": 24,
+  "engineeringChecks": 10,
+  "phase1Groups": 6,
+  "legacy": {
+    "passed": 42,
+    "total": 65,
+    "newFailures": [
+      "verify-secondary-round10.cjs",
+      "verify-upgrades-v091.cjs"
+    ],
+    "removed": []
+  },
+  "browser": {
+    "origin": "http://127.0.0.1:8811",
+    "syntheticOnly": true,
+    "migration": {
+      "before": 40,
+      "after": 60,
+      "reload": 60
+    },
+    "pureV4": {
+      "coins": 321,
+      "cores": 12
+    },
+    "badSaveProtected": true,
+    "latestSetupResearchCap": 2,
+    "latestChallengeDisabled": true,
+    "seed": 27101,
+    "startReloadContinue": true,
+    "warnings": [],
+    "errors": [],
+    "screenshots": [
+      "save-v4-migration.png",
+      "save-v4-recovery.png",
+      "save-v4-setup.png"
+    ],
+    "migrationAndRecoveryCapturedBeforeMetaChanges": true
+  },
+  "incomplete": [
+    "pending reward/route/shop resume and transactions",
+    "remaining legacy overlays/UI",
+    "full schema",
+    "HUD/mobile/4K",
+    "balance/economy/audio/human playtest"
+  ]
+}

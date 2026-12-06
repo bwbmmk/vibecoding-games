@@ -1,0 +1,7 @@
+const assert=require('assert'),{makeGame}=require('./harness-v050.cjs');let n=0;
+function g(){const x=makeGame();x.run("begin();enemies=[];hazards=[];platformList=[];boss.active=false;player.x=100;player.y=100;combatSlot='secondary'");return x;}
+{const x=g();x.run("spawnEnemy('elite',200,40,0);spawnEnemy('elite',200,180,0);enemies[0].hp=10;enemies[1].hp=1;save.secondary='wisp';fireBullet(0);rogueProjectileStep(.05)");assert.ok(x.run('bullets[0].vy>0'));x.run("save.secondary='pistol';bullets=[];fireBullet(0)");assert.ok(x.run('Math.abs(bullets[0].vy)<.001'));n++;}
+{const x=g();x.run("save.secondary='skipjack';fireBullet(0);var b=bullets[0];b.x=100;b.y=100;b.vx=400;b.vy=0;platformList=[{x:105,y:90,w:5,h:30}];spawnEnemy('elite',140,180,0);rogueProjectileStep(.02)");assert.equal(x.run('b.roguePattern'),'straight');assert.ok(x.run('b.vy>0'));assert.ok(x.run('rogueAttackFX.length>=2'));n++;}
+{const x=g();x.run("save.secondary='halo';fireBullet(0);rogueProjectileStep(.1)");assert.ok(x.run("bullets.every(b=>b.roguePattern==='orbit')"));x.run('rogueProjectileStep(.4)');assert.ok(x.run("bullets.every(b=>b.roguePattern==='straight'&&Math.hypot(b.vx,b.vy)>200)"));n++;}
+{const x=g();x.run("save.secondary='discgun';fireBullet(0);var b=bullets[0];b.x=200;b.y=100;b.hitSet.add(77);b.rogueAge=.37;rogueProjectileStep(.02)");assert.equal(x.run('b.pierce'),true);assert.equal(x.run('b.hitSet.size'),0);x.run('b.hitSet.add(77);rogueProjectileStep(.02)');assert.equal(x.run('b.hitSet.size'),1);assert.ok(x.run('b.vx<0'));n++;}
+console.log(n+' weapon trait scenarios passed');

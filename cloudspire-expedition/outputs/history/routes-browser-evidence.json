@@ -1,0 +1,127 @@
+{
+  "date": "2026-10-28",
+  "method": "Owned QA port 8814; actual route buttons, injected main-write rejection and explicit completion control. This is not natural combat completion.",
+  "intermediateBuild": "build:2026-10-27T00:00:00.000Z sha256:cf8c29b5e0f4",
+  "limitations": [
+    "Initial failed-choice samples precede the final text-only modifier description correction.",
+    "The final three-card sample did not have a native fullscreen stack; fullscreen initial-route continuity is covered by the 14-group VM lifecycle test, not claimed as a browser fullscreen pass."
+  ],
+  "observations": [
+    {
+      "cards": [
+        {
+          "id": "route-0-2",
+          "text": "补给站天际要塞立即 +25 废料 · 本关多一次补给选定路线 +10 废料",
+          "token": "3611860942-0"
+        },
+        {
+          "id": "route-0-0",
+          "text": "补给站云上工厂立即 +25 废料 · 本关多一次补给选定路线 +10 废料",
+          "token": "3611860942-0"
+        },
+        {
+          "id": "route-0-3",
+          "text": "急速区装配回廊敌人移速 +10% · 废料 +15%选定路线 +10 废料",
+          "token": "3611860942-0"
+        }
+      ],
+      "heading": "选择下一段区域",
+      "scenario": "initial-three"
+    },
+    {
+      "cards": [
+        {
+          "id": "route-0-2",
+          "text": "补给站天际要塞立即 +25 废料 · 本关多一次补给选定路线 +10 废料",
+          "token": "3611860942-0"
+        },
+        {
+          "id": "route-0-0",
+          "text": "补给站云上工厂立即 +25 废料 · 本关多一次补给选定路线 +10 废料",
+          "token": "3611860942-0"
+        },
+        {
+          "id": "route-0-3",
+          "text": "急速区装配回廊敌人移速 +10% · 废料 +15%选定路线 +10 废料",
+          "token": "3611860942-0"
+        }
+      ],
+      "issue": "写入未成功，选择与余额未变，请重试。",
+      "scenario": "choice-write-failed"
+    },
+    {
+      "cards": [
+        {
+          "id": "route-0-2",
+          "text": "补给站天际要塞立即 +25 废料 · 本关多一次补给选定路线 +10 废料",
+          "token": "3611860942-0"
+        },
+        {
+          "id": "route-0-0",
+          "text": "补给站云上工厂立即 +25 废料 · 本关多一次补给选定路线 +10 废料",
+          "token": "3611860942-0"
+        },
+        {
+          "id": "route-0-3",
+          "text": "急速区装配回廊敌人移速 +10% · 废料 +15%选定路线 +10 废料",
+          "token": "3611860942-0"
+        }
+      ],
+      "scenario": "refresh-first-draft"
+    },
+    {
+      "cards": [
+        {
+          "id": "route-0-0",
+          "text": "补给站云上工厂立即 +25 废料 · 本关多一次补给选定路线 +10 废料",
+          "token": "3611860942-3"
+        },
+        {
+          "id": "route-0-3",
+          "text": "急速区装配回廊敌人移速 +10% · 废料 +15%选定路线 +10 废料",
+          "token": "3611860942-3"
+        }
+      ],
+      "scenario": "second-two",
+      "sub": "本幕第 2 次选择 · 2 选 1；未选区域保留原修饰。候选与修饰已保存，刷新后保持不变。"
+    },
+    {
+      "build": "build:2026-10-27T00:00:00.000Z sha256:b83df56a3923",
+      "cards": [
+        {
+          "id": "route-0-0",
+          "text": "补给站云上工厂选定额外 +25 废料选定路线 +10 废料",
+          "token": "3611860942-3"
+        },
+        {
+          "id": "route-0-3",
+          "text": "急速区装配回廊敌人移速 +10% · 选定额外 +10 废料选定路线 +10 废料",
+          "token": "3611860942-3"
+        }
+      ],
+      "scenario": "final-second-after-refresh"
+    },
+    {
+      "build": "build:2026-10-27T00:00:00.000Z sha256:b83df56a3923",
+      "cards": [
+        {
+          "id": "route-0-2",
+          "text": "补给站天际要塞选定额外 +25 废料选定路线 +10 废料"
+        },
+        {
+          "id": "route-0-0",
+          "text": "补给站云上工厂选定额外 +25 废料选定路线 +10 废料"
+        },
+        {
+          "id": "route-0-3",
+          "text": "急速区装配回廊敌人移速 +10% · 选定额外 +10 废料选定路线 +10 废料"
+        }
+      ],
+      "nativeStack": [],
+      "overlayParent": "",
+      "scenario": "final-first-draft",
+      "stageHidden": true,
+      "visible": true
+    }
+  ]
+}

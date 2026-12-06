@@ -1,0 +1,6 @@
+1 1 {"state":"reward","elapsed":17,"x":1841,"hp":5,"kills":7,"boss":0,"damage":["projectile"]}
+2 1 {"state":"reward","elapsed":24,"x":2661,"hp":5,"kills":10,"boss":0,"damage":["projectile","projectile","projectile"]}
+3 1 {"state":"reward","elapsed":30,"x":7711,"hp":3,"kills":8,"boss":-1,"damage":["projectile","boss-contact","boss-contact"]}
+4 1 {"state":"reward","elapsed":31,"x":3490,"hp":2,"kills":3,"boss":0,"damage":["contact","projectile","contact","projectile","contact","contact","projectile","contact","projectile","contact","contact","contact"]}
+5 1 {"state":"dead","elapsed":34,"x":3208,"hp":0,"kills":5,"boss":0,"damage":["projectile","contact","contact","projectile","contact","projectile","contact","contact","projectile","projectile","contact","contact"]}
+5 2 {"state":"dead","elapsed":34,"x":3208,"hp":0,"kills":5,"boss":0,"damage":["projectile","contact","contact","projectile","contact","projectile","contact","contact","projectile","projectile","contact","contact"]}

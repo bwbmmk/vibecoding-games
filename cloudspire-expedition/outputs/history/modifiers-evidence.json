@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "artifactSha256": "73b46a91445855976510172f26bcbf7beb99e3c48d6afb03ac73006caf9647c4",
+  "groups": 12,
+  "checks": [
+    "v2 freezes six modifiers while v1 generation and rewards retain original semantics",
+    "stage scrap percentages accumulate fractional small kills and exclude skip awards",
+    "hazard and fog cores commit only on clear, failures retry once and refresh never regrants",
+    "low gravity changes real jump and every enemy birth speed exactly once",
+    "storm adds one bounded child per enemy firing event, including ecological shots",
+    "first supply reward opens a saved extra shop with atomic purchases, exit and stale-token guards",
+    "second normal supply shop proceeds to Boss rather than creating a seventh route choice",
+    "forged supply shops and edited generation versions drop only the active run",
+    "fans have deterministic positions, pause freezes forces and swept pushes cannot cross walls",
+    "flame and acid use supporting ground for real contact, and ordinary jumping avoids the active band",
+    "fog render does not mutate world or cover later projectile and HUD layers",
+    "fan placement proves complete static support with edge margins or skips missing ground"
+  ],
+  "scope": "Real engine isolated fixtures and synthetic stage completion; not natural runs, balance, or physical touch"
+}

@@ -1,0 +1,3 @@
+const fs=require('fs'),assert=require('assert'),{makeGame}=require('./harness-v050.cjs');const g=makeGame();g.run('begin(11);boss.active=true;player.hp=2;charge=100;');g.run(fs.readFileSync('work/combat-hud-round05.js','utf8'));g.run("var before=JSON.stringify({player,weaponAmmo,charge,save});ctx.fillRect=(...v)=>{if(v.length!==4||v.some(n=>!Number.isFinite(n)))throw Error('bad rect')};drawHud();drawEquipmentHud();drawRogueHud();drawLabels();if(before!==JSON.stringify({player,weaponAmmo,charge,save}))throw Error('HUD mutated gameplay');");assert.ok(g.drawn.labels.length+g.drawn.world.length>0);console.log('HUD renders late-stage survival/ammo/skill layers without state mutation; browser visual review pending');
+
+

@@ -1,0 +1,72 @@
+/* Cloudport key art and campaign information hierarchy. */
+#lobby .launch-card {
+  isolation: isolate;
+  min-height: clamp(410px, 40vw, 520px);
+  background: #0c2535 url("__CLOUDPORT_ART__") center 49% / cover no-repeat;
+  border-color: #627f80;
+}
+
+#lobby .launch-card::before, #lobby .hero-corner, #lobby-scene { display: none; }
+#lobby .hero-shade {
+  background: linear-gradient(90deg, #061725eb 0%, #071d2bcc 25%, #0b24364d 55%, transparent 80%),
+              linear-gradient(0deg, #081824d9 0%, transparent 23%);
+}
+#lobby .launch-copy { width: min(70%, 420px); }
+#lobby .launch-card h1 { font-size: clamp(36px, 4.1vw, 58px); line-height: 1.16; }
+#lobby .launch-card h1 em { font-size: .75em; }
+#lobby .launch-card p { max-width: 27ch; color: #e2ebeb; font-size: 15px; }
+#lobby .launch-card .pill {
+  background: #0b2538;
+  color: #b8e6de;
+  border: 1px solid #70988c;
+  box-shadow: none;
+}
+#lobby .launch-card .character-bay {
+  left: auto;
+  right: 16px;
+  top: auto;
+  bottom: 52px;
+  height: 126px;
+  width: 135px;
+  background: #081925dc;
+  border: 1px solid #789b9c80;
+  border-radius: 8px;
+}
+#lobby .bay-label { top: 10px; font-size: 10px; letter-spacing: .08em; }
+#lobby .character-bay .portrait { width: 82px; height: 75px; }
+#lobby .bay-platform { bottom: 27px; width: 74px; }
+#lobby .bay-caption {
+  bottom: 6px;
+  width: 100%;
+  color: #d4e7e8;
+  text-align: center;
+  font-size: 10px;
+}
+#lobby .bay-caption b, #lobby .bay-caption span { display: inline; }
+#lobby .entry-grid .entry { background: #112939; }
+#lobby .entry-grid .entry:hover, #lobby .entry-grid .entry:focus-visible {
+  background: #1e4050;
+  border-color: #8fb2b4;
+}
+.hud-evade { display: block; margin-top: 6px; color: #a5e8db; }
+.ex-field-note {
+  padding: 10px 14px;
+  border-left: 2px solid #72cdbc;
+  background: #1b3847;
+  color: #d3e8e7;
+}
+.ex-field-note b { color: #a9eadd; }
+.ex-cards.campaign-talents { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.campaign-talents .ex-card-btn { min-height: 0; }
+.mobile [data-key="ShiftLeft"] { color: #a2f4df; }
+
+@media (max-width: 650px) {
+  #lobby .launch-card { min-height: 386px; background-position: 60% 50%; }
+  #lobby .hero-shade { background: linear-gradient(90deg,#061725df,#071b2cb0 48%,#071b2c22); }
+  #lobby .launch-card h1 { font-size: clamp(30px, 7vw, 42px); }
+  #lobby .launch-card p { font-size: 13px; }
+  #lobby .launch-card .character-bay { display: none; }
+  #lobby .launch-copy { width: min(94%, 290px); }
+  .hud-evade { margin-top: 3px; font-size: 11px; }
+  .campaign-talents .ex-card-btn { padding: 9px; }
+}

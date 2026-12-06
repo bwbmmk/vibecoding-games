@@ -1,0 +1,41 @@
+[
+  {
+    "id": "throne",
+    "sourceFile": "throne-atlas.png",
+    "generationFile": "exec-005d515b-f345-4118-9beb-b8c964562045.png",
+    "tool": "Built-in imagegen",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "poster": "../throne-v2.jpg",
+    "sha256": "19e534587ed4dc2a1768c11b8ee7c7af1c05ef2abdcb50978af173934ec8d972",
+    "posterSha256": "033aa3ead161c1592008f5afd5be3a1dad5df4cd17127ec9759044849b9c8953"
+  },
+  {
+    "id": "night",
+    "sourceFile": "night-atlas.png",
+    "generationFile": "exec-148418fa-7f08-4d54-8d90-883d05a51c4e.png",
+    "tool": "Built-in imagegen",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "poster": "../night-v2.jpg",
+    "sha256": "5e550d05b1dba61c25beef386b8bf650557795409d1bfff3331513073dff21c4",
+    "posterSha256": "c9e000ffb7bad60a8bb0f1681597abcb9534e2ef6a1e1c9058ce9f76b284cb81"
+  },
+  {
+    "id": "embers",
+    "sourceFile": "embers-atlas.png",
+    "generationFile": "exec-67737fcc-9066-42c7-b1cb-b6113346ab62.png",
+    "tool": "Built-in imagegen",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "poster": "../embers-v2.jpg",
+    "sha256": "ae06da0251149ca65242586a903edbfa3b3a026c68bf08908d94b211adc6c762",
+    "posterSha256": "a8bcfc5756165ef953b11c6729a471d5a30292d55cb62cf77ce2d70c48248cf3"
+  }
+]

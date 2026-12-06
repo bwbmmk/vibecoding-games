@@ -1,0 +1,2 @@
+# Preserve exact bytes of the frozen build and existing mixed line endings.
+* -text

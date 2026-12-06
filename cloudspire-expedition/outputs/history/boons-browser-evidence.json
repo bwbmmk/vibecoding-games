@@ -1,0 +1,78 @@
+{
+  "scope": "Local HTTP QA controls synthesize completion; real reward choice, write failure, refresh and reroll UI; no natural completion or physical touch",
+  "observations": [
+    {
+      "build": "build:2026-10-27T00:00:00.000Z sha256:1b16f2b27b72",
+      "cards": [
+        {
+          "id": "scavenger",
+          "text": "普通拾荒者吸引40距离内的金币拾取物 / 层吸引距离 +0 → 吸引距离 +40资源 · 0/2 → 1/2"
+        },
+        {
+          "id": "glass",
+          "text": "传说玻璃大炮伤害 +35%，最大装甲 -2伤害 +0% / 最大装甲 +0 → 伤害 +35% / 最大装甲 -2火力 · 0/1 → 1/1"
+        },
+        {
+          "id": "reroll",
+          "text": "稀有重掷核心本局获得 1 次奖励重掷未启用 → 本局获得 1 次奖励重掷资源 · 0/1 → 1/1"
+        }
+      ],
+      "case": "reward-preview-reload"
+    },
+    {
+      "cards": [
+        "scavenger",
+        "glass",
+        "reroll"
+      ],
+      "case": "failed-choice",
+      "issue": " 可在设置的“存档与恢复”中处理。"
+    },
+    {
+      "case": "grant-once-across-reload",
+      "reroll": "重掷（剩余 1）"
+    },
+    {
+      "cards": [
+        "energy",
+        "repair",
+        "execute"
+      ],
+      "case": "reroll-consumed",
+      "rerollButtons": 0
+    },
+    {
+      "cards": [
+        "energy",
+        "repair",
+        "execute"
+      ],
+      "case": "reroll-persisted-after-refresh",
+      "h": 768,
+      "overflow": false,
+      "rerollButtons": 0,
+      "w": 1366
+    },
+    {
+      "cards": [
+        {
+          "h": 181.0625,
+          "w": 295
+        },
+        {
+          "h": 181.0625,
+          "w": 295
+        },
+        {
+          "h": 181.0625,
+          "w": 295
+        }
+      ],
+      "case": "reward375",
+      "h": 812,
+      "overflow": false,
+      "skipBottom": 793,
+      "w": 375
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "throne",
+    "decodedVideoFrames": 576,
+    "uniqueFrames": 573,
+    "decodedAudioSeconds": 24.0,
+    "peak": 0.38471710681915283,
+    "rms": 0.06875652819871902,
+    "lastSecondRMS": 0.0,
+    "bytes": 4754347,
+    "sha256": "bc39d918f724f7c70f168851536f82e8d93f4360af7c01efd4d8e6c732a240ed"
+  },
+  {
+    "id": "night",
+    "decodedVideoFrames": 575,
+    "uniqueFrames": 573,
+    "decodedAudioSeconds": 24.0,
+    "peak": 0.4243699908256531,
+    "rms": 0.0739482045173645,
+    "lastSecondRMS": 0.0,
+    "bytes": 5723988,
+    "sha256": "804df700a6d0b975809bbdd8f8e9104d8f1e6cc787283ecf3734480acf490a26"
+  },
+  {
+    "id": "embers",
+    "decodedVideoFrames": 576,
+    "uniqueFrames": 576,
+    "decodedAudioSeconds": 24.0,
+    "peak": 0.39290285110473633,
+    "rms": 0.07969613373279572,
+    "lastSecondRMS": 0.0,
+    "bytes": 5355882,
+    "sha256": "3994d02a2758a2184fd46e47398db4f708008be0c5b3974f0086f85fd9755431"
+  }
+]

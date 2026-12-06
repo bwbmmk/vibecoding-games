@@ -1,0 +1,8 @@
+#runtime-error[hidden]{display:none}
+#runtime-error{position:fixed;inset:0;z-index:200000;background:#071522f5;display:flex;align-items:center;justify-content:center;padding:12px;overflow:auto;color:#edf4ef}
+.runtime-card{width:min(700px,100%);max-height:calc(100dvh - 24px);overflow:auto;background:#163044;border:1px solid #b6bfc0;padding:20px;font:clamp(14px,1vw,24px)/1.5 system-ui,sans-serif}
+.runtime-card h2{font-size:1.4em;margin-top:0}.runtime-actions{display:flex;flex-wrap:wrap;gap:8px}.runtime-card button,#copy-diagnostics{min-height:44px}
+.diagnostic-text{display:block;width:100%;min-height:140px;max-height:35vh;resize:vertical;margin-top:12px;color:#eff7ed;background:#0c1e2b;border:1px solid #7292a2;font:14px/1.4 monospace;white-space:pre-wrap;overflow-wrap:anywhere}.diagnostic-text[hidden]{display:none}
+.dialog-fallback-backdrop{position:fixed;inset:0;z-index:9998;background:#030c19d9}
+#menu-dialog.dialog-fallback{position:fixed;inset:0;z-index:9999;display:block;margin:auto;width:min(760px,calc(100vw - 24px));height:max-content;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto}
+@media(max-height:540px){.runtime-card{padding:12px}.runtime-card h2{margin-bottom:6px}}

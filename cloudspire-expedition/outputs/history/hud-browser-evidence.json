@@ -1,0 +1,2761 @@
+{
+  "date": "2026-10-28",
+  "artifactSha256": "0a6fb101bab97a892b3e82dc00be87bc785ed40383afbc3f84a1bdbf227f8b0b",
+  "provenance": "Persisted browser observations collected during the HUD batch before the final overlay-host fix. The final artifact has matching engineering/full regression evidence; do not treat every screenshot as a fresh replay of that final hash.",
+  "rawPath": "review/hud-observations-in-progress.json",
+  "rawSha256": "3d9ef9b65c472dbdf7641e7419e856683d468360a2208a17ab01524d79a94ffa",
+  "checks": [
+    {
+      "name": "1366 world at least 1100x620",
+      "ok": true
+    },
+    {
+      "name": "1366 world preserves 16:9",
+      "ok": true
+    },
+    {
+      "name": "combat header hidden and tutorial has its own controls row",
+      "ok": true
+    },
+    {
+      "name": "combat812: all ten touch buttons at least 44px",
+      "ok": true
+    },
+    {
+      "name": "combat812: four directions at least 56px",
+      "ok": true
+    },
+    {
+      "name": "combat812: controls fit viewport",
+      "ok": true
+    },
+    {
+      "name": "combat812: HUD outside world",
+      "ok": true
+    },
+    {
+      "name": "combat375: all ten touch buttons at least 44px",
+      "ok": true
+    },
+    {
+      "name": "combat375: four directions at least 56px",
+      "ok": true
+    },
+    {
+      "name": "combat375: controls fit viewport",
+      "ok": true
+    },
+    {
+      "name": "combat375: HUD outside world",
+      "ok": true
+    },
+    {
+      "name": "pause375: visible CTAs at least 44px",
+      "ok": true
+    },
+    {
+      "name": "death812: visible CTAs at least 44px",
+      "ok": true
+    },
+    {
+      "name": "death375: visible CTAs at least 44px",
+      "ok": true
+    },
+    {
+      "name": "win812: visible CTAs at least 44px",
+      "ok": true
+    },
+    {
+      "name": "win375: visible CTAs at least 44px",
+      "ok": true
+    },
+    {
+      "name": "native4kVerified: CSS fullscreen pseudo-class confirms native stage",
+      "ok": true
+    },
+    {
+      "name": "native4kVerified: HUD font within 14-34px",
+      "ok": true
+    },
+    {
+      "name": "native1920Verified: CSS fullscreen pseudo-class confirms native stage",
+      "ok": true
+    },
+    {
+      "name": "native1920Verified: HUD font within 14-34px",
+      "ok": true
+    },
+    {
+      "name": "nested native fullscreen exits fully",
+      "ok": true
+    },
+    {
+      "name": "native mouse hold consumes ammunition",
+      "ok": true
+    }
+  ],
+  "observations": [
+    {
+      "scenario": "combat1366",
+      "boss": {
+        "display": "none",
+        "font": "14px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 104,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1350,
+        "x": 8,
+        "y": 652.625
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 321 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "14px",
+        "h": 644.625,
+        "parent": "hud-shell",
+        "text": "金币 321 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 天际要塞\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 191.234375,
+        "x": 1166.375,
+        "y": 8
+      },
+      "notice": {
+        "display": "block",
+        "font": "14px",
+        "h": 29.59375,
+        "parent": "world-messages",
+        "text": "第 1 幕 · 1/3 · 天际要塞 · 错峰激光门",
+        "w": 249.875,
+        "x": 456.4375,
+        "y": 16
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 243,
+        "x": 8,
+        "y": 658.625
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 748.625,
+        "parent": "",
+        "text": "第 1 幕 · 1/3 · 天际要塞 · 错峰激光门\n金币 321 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 天际要塞\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操作\n收起状",
+        "w": 1350,
+        "x": 8,
+        "y": 8
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1350,
+        "x": 8,
+        "y": 712.625
+      },
+      "viewport": [
+        1366,
+        768
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 644.625,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 1146,
+        "x": 8.375,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "combat812",
+      "boss": {
+        "display": "none",
+        "font": "14px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 160,
+        "parent": "stage has-dom-hud",
+        "text": "◀\n▶\n↑\n↓\n切枪 Q\n近战 E\n跳跃\n射击\n换弹 R\n过载\n暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 812,
+        "x": 0,
+        "y": 214.875
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 321 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "14px",
+        "h": 214.875,
+        "parent": "hud-shell",
+        "text": "突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹",
+        "w": 176,
+        "x": 513,
+        "y": 0
+      },
+      "notice": {
+        "display": "block",
+        "font": "14px",
+        "h": 27.59375,
+        "parent": "world-messages",
+        "text": "第 1 幕 · 1/3 · 天际要塞 · 错峰激光门",
+        "w": 245.875,
+        "x": 191.0625,
+        "y": 5
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 231,
+        "x": 4,
+        "y": 218.875
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 375,
+        "parent": "",
+        "text": "第 1 幕 · 1/3 · 天际要塞 · 错峰激光门\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n◀\n▶\n↑\n↓\n切枪 Q\n近战 E\n跳跃\n射击\n换弹 R\n过载\n暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 812,
+        "x": 0,
+        "y": 0
+      },
+      "touch": [
+        {
+          "h": 56,
+          "key": "KeyA",
+          "w": 56,
+          "x": 4,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "KeyD",
+          "w": 56,
+          "x": 64,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "KeyW",
+          "w": 56,
+          "x": 381.296875,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "KeyS",
+          "w": 56,
+          "x": 441.296875,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "KeyQ",
+          "w": 53.5625,
+          "x": 501.296875,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "KeyE",
+          "w": 49.84375,
+          "x": 558.859375,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "Space",
+          "w": 44,
+          "x": 612.703125,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "KeyJ",
+          "w": 44,
+          "x": 660.703125,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "KeyR",
+          "w": 51.296875,
+          "x": 708.703125,
+          "y": 266.875
+        },
+        {
+          "h": 56,
+          "key": "KeyK",
+          "w": 44,
+          "x": 764,
+          "y": 266.875
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 804,
+        "x": 4,
+        "y": 326.875
+      },
+      "viewport": [
+        812,
+        375
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 214.875,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 382,
+        "x": 123,
+        "y": 0
+      }
+    },
+    {
+      "scenario": "combat375",
+      "boss": {
+        "display": "none",
+        "font": "14px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 230,
+        "parent": "stage has-dom-hud",
+        "text": "◀\n▶\n↑\n↓\n切枪 Q\n近战 E\n跳跃\n射击\n换弹 R\n过载\n暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 375,
+        "x": 0,
+        "y": 275.015625
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 321 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "14px",
+        "h": 64.078125,
+        "parent": "hud-shell",
+        "text": "突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹",
+        "w": 375,
+        "x": 0,
+        "y": 210.9375
+      },
+      "notice": {
+        "display": "block",
+        "font": "14px",
+        "h": 27.59375,
+        "parent": "world-messages",
+        "text": "第 1 幕 · 1/3 · 天际要塞 · 错峰激光门",
+        "w": 245.875,
+        "x": 64.5625,
+        "y": 4
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 54,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 214,
+        "x": 4,
+        "y": 279.015625
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 812,
+        "parent": "",
+        "text": "第 1 幕 · 1/3 · 天际要塞 · 错峰激光门\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n◀\n▶\n↑\n↓\n切枪 Q\n近战 E\n跳跃\n射击\n换弹 R\n过载\n暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 375,
+        "x": 0,
+        "y": 0
+      },
+      "touch": [
+        {
+          "h": 116,
+          "key": "KeyA",
+          "w": 56,
+          "x": 4,
+          "y": 337.015625
+        },
+        {
+          "h": 116,
+          "key": "KeyD",
+          "w": 56,
+          "x": 64,
+          "y": 337.015625
+        },
+        {
+          "h": 56,
+          "key": "KeyW",
+          "w": 57.75,
+          "x": 128,
+          "y": 337.015625
+        },
+        {
+          "h": 56,
+          "key": "KeyS",
+          "w": 57.75,
+          "x": 189.75,
+          "y": 337.015625
+        },
+        {
+          "h": 56,
+          "key": "KeyQ",
+          "w": 57.75,
+          "x": 251.5,
+          "y": 337.015625
+        },
+        {
+          "h": 56,
+          "key": "KeyE",
+          "w": 57.75,
+          "x": 313.25,
+          "y": 337.015625
+        },
+        {
+          "h": 56,
+          "key": "Space",
+          "w": 57.75,
+          "x": 128,
+          "y": 397.015625
+        },
+        {
+          "h": 56,
+          "key": "KeyJ",
+          "w": 57.75,
+          "x": 189.75,
+          "y": 397.015625
+        },
+        {
+          "h": 56,
+          "key": "KeyR",
+          "w": 57.75,
+          "x": 251.5,
+          "y": 397.015625
+        },
+        {
+          "h": 56,
+          "key": "KeyK",
+          "w": 57.75,
+          "x": 313.25,
+          "y": 397.015625
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 367,
+        "x": 4,
+        "y": 457.015625
+      },
+      "viewport": [
+        375,
+        812
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 210.9375,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 375,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "scenario": "fullscreen1920",
+      "boss": {
+        "display": "none",
+        "font": "15.36px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 104,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1904,
+        "x": 8,
+        "y": 920.9375
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 321 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "15.36px",
+        "h": 912.9375,
+        "parent": "hud-shell",
+        "text": "金币 321 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 天际要塞\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 268.796875,
+        "x": 1643.09375,
+        "y": 8
+      },
+      "notice": {
+        "display": "none",
+        "font": "15.36px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 243,
+        "x": 8,
+        "y": 926.9375
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 1016.9375,
+        "parent": "",
+        "text": "金币 321 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 天际要塞\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D ",
+        "w": 1904,
+        "x": 8,
+        "y": 8
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1904,
+        "x": 8,
+        "y": 980.9375
+      },
+      "viewport": [
+        1920,
+        1080
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 912.9375,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 1623,
+        "x": 8.09375,
+        "y": 8
+      },
+      "fullscreen": null
+    },
+    {
+      "scenario": "window4k",
+      "boss": {
+        "display": "none",
+        "font": "28px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 104,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3824,
+        "x": 8,
+        "y": 1983.5
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 321 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "30px",
+        "h": 1975.5,
+        "parent": "hud-shell",
+        "text": "金币 321 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 天际要塞\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 300,
+        "x": 3532,
+        "y": 8
+      },
+      "notice": {
+        "display": "none",
+        "font": "28px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 323,
+        "x": 8,
+        "y": 1989.5
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 2079.5,
+        "parent": "",
+        "text": "金币 321 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 天际要塞\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D ",
+        "w": 3824,
+        "x": 8,
+        "y": 8
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3824,
+        "x": 8,
+        "y": 2043.5
+      },
+      "viewport": [
+        3840,
+        2160
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 1975.5,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 3512,
+        "x": 8,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "4kFullscreenFallback",
+      "boss": {
+        "display": "block",
+        "font": "28px",
+        "h": 62.1875,
+        "parent": "world-messages",
+        "text": "熔炉暴君",
+        "w": 650,
+        "x": 1439,
+        "y": 16
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 109.59375,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3824,
+        "x": 8,
+        "y": 1983.5
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 0 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "30px",
+        "h": 1975.5,
+        "parent": "hud-shell",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 300,
+        "x": 3532,
+        "y": 8
+      },
+      "notice": {
+        "display": "block",
+        "font": "28px",
+        "h": 49.1875,
+        "parent": "world-messages",
+        "text": "Boss锁定预警：保持移动，观察地面标记并在闪光前离开。",
+        "w": 755.296875,
+        "x": 1386.34375,
+        "y": 84.1875
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 323,
+        "x": 8,
+        "y": 1989.5
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 2085.09375,
+        "parent": "",
+        "text": "熔炉暴君\nBoss锁定预警：保持移动，观察地面标记并在闪光前离开。\n金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操",
+        "w": 3824,
+        "x": 8,
+        "y": 8
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "24px",
+        "h": 49.59375,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3824,
+        "x": 8,
+        "y": 2043.5
+      },
+      "viewport": [
+        3840,
+        2160
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 1975.5,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 3512,
+        "x": 8,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "4kExpandedLayout",
+      "mode": {
+        "fallback": null,
+        "label": "全屏",
+        "native": null
+      },
+      "boss": {
+        "display": "block",
+        "font": "28px",
+        "h": 62.1875,
+        "parent": "world-messages",
+        "text": "熔炉暴君",
+        "w": 650,
+        "x": 1439,
+        "y": 16
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 109.59375,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3824,
+        "x": 8,
+        "y": 1983.5
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 0 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "30px",
+        "h": 1975.5,
+        "parent": "hud-shell",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 300,
+        "x": 3532,
+        "y": 8
+      },
+      "notice": {
+        "display": "block",
+        "font": "28px",
+        "h": 49.1875,
+        "parent": "world-messages",
+        "text": "Boss锁定预警：保持移动，观察地面标记并在闪光前离开。",
+        "w": 755.296875,
+        "x": 1386.34375,
+        "y": 84.1875
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 323,
+        "x": 8,
+        "y": 1989.5
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 2085.09375,
+        "parent": "",
+        "text": "熔炉暴君\nBoss锁定预警：保持移动，观察地面标记并在闪光前离开。\n金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操",
+        "w": 3824,
+        "x": 8,
+        "y": 8
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "24px",
+        "h": 49.59375,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3824,
+        "x": 8,
+        "y": 2043.5
+      },
+      "viewport": [
+        3840,
+        2160
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 1975.5,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 3512,
+        "x": 8,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "4kExpandedAfterSyntheticRefusal",
+      "mode": {
+        "fallback": null,
+        "label": "全屏",
+        "native": null
+      },
+      "boss": {
+        "display": "block",
+        "font": "28px",
+        "h": 62.1875,
+        "parent": "world-messages",
+        "text": "熔炉暴君",
+        "w": 650,
+        "x": 1439,
+        "y": 16
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 109.59375,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3824,
+        "x": 8,
+        "y": 1983.5
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 0 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "30px",
+        "h": 1975.5,
+        "parent": "hud-shell",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 300,
+        "x": 3532,
+        "y": 8
+      },
+      "notice": {
+        "display": "block",
+        "font": "28px",
+        "h": 49.1875,
+        "parent": "world-messages",
+        "text": "Boss锁定预警：保持移动，观察地面标记并在闪光前离开。",
+        "w": 755.296875,
+        "x": 1386.34375,
+        "y": 84.1875
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 323,
+        "x": 8,
+        "y": 1989.5
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 2085.09375,
+        "parent": "",
+        "text": "熔炉暴君\nBoss锁定预警：保持移动，观察地面标记并在闪光前离开。\n金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操",
+        "w": 3824,
+        "x": 8,
+        "y": 8
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "24px",
+        "h": 49.59375,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3824,
+        "x": 8,
+        "y": 2043.5
+      },
+      "viewport": [
+        3840,
+        2160
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 1975.5,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 3512,
+        "x": 8,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "4kExpandedVerified",
+      "mode": {
+        "fallback": "stage",
+        "label": "退出全屏",
+        "native": null
+      },
+      "boss": {
+        "display": "block",
+        "font": "28px",
+        "h": 62.1875,
+        "parent": "world-messages",
+        "text": "熔炉暴君",
+        "w": 650,
+        "x": 1439,
+        "y": 8
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 109.59375,
+        "parent": "stage has-dom-hud viewport-fullscreen",
+        "text": "暂停\n操作\n收起状态\n退出全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3840,
+        "x": 0,
+        "y": 1984.5
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 0 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "30px",
+        "h": 1984.5,
+        "parent": "hud-shell",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 300,
+        "x": 3540,
+        "y": 0
+      },
+      "notice": {
+        "display": "block",
+        "font": "28px",
+        "h": 49.1875,
+        "parent": "world-messages",
+        "text": "浏览器未提供原生全屏，已展开全屏布局",
+        "w": 526,
+        "x": 1501,
+        "y": 76.1875
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n退出全屏",
+        "w": 351,
+        "x": 0,
+        "y": 1990.5
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 2160,
+        "parent": "",
+        "text": "熔炉暴君\n浏览器未提供原生全屏，已展开全屏布局\n金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操作\n收起状态\n退出全",
+        "w": 3840,
+        "x": 0,
+        "y": 0
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "24px",
+        "h": 49.59375,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3840,
+        "x": 0,
+        "y": 2044.5
+      },
+      "viewport": [
+        3840,
+        2160
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 1984.5,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 3528,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "scenario": "1920ExpandedVerified",
+      "mode": {
+        "fallback": "stage",
+        "native": null
+      },
+      "boss": {
+        "display": "block",
+        "font": "15.36px",
+        "h": 44.5,
+        "parent": "world-messages",
+        "text": "熔炉暴君",
+        "w": 650,
+        "x": 494.59375,
+        "y": 8
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 104,
+        "parent": "stage has-dom-hud viewport-fullscreen",
+        "text": "暂停\n操作\n收起状态\n退出全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1920,
+        "x": 0,
+        "y": 921.9375
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 0 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "15.36px",
+        "h": 921.9375,
+        "parent": "hud-shell",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 268.796875,
+        "x": 1651.09375,
+        "y": 0
+      },
+      "notice": {
+        "display": "block",
+        "font": "15.36px",
+        "h": 31.5,
+        "parent": "world-messages",
+        "text": "Boss锁定预警：保持移动，观察地面标记并在闪光前离开。",
+        "w": 424.265625,
+        "x": 607.453125,
+        "y": 58.5
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n退出全屏",
+        "w": 271,
+        "x": 0,
+        "y": 927.9375
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 1080,
+        "parent": "",
+        "text": "熔炉暴君\nBoss锁定预警：保持移动，观察地面标记并在闪光前离开。\n金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 3/3 · 3/9 · 装配回廊\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操",
+        "w": 1920,
+        "x": 0,
+        "y": 0
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1920,
+        "x": 0,
+        "y": 981.9375
+      },
+      "viewport": [
+        1920,
+        1080
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 921.9375,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 1639,
+        "x": 0.09375,
+        "y": 0
+      }
+    },
+    {
+      "scenario": "death812",
+      "buttons": [
+        {
+          "bottom": 358,
+          "h": 44.390625,
+          "text": "新的远征",
+          "w": 90,
+          "x": 25,
+          "y": 313.609375
+        },
+        {
+          "bottom": 358,
+          "h": 44.390625,
+          "text": "复制分享码",
+          "w": 104,
+          "x": 125,
+          "y": 313.609375
+        },
+        {
+          "bottom": 358,
+          "h": 44.390625,
+          "text": "返回大厅",
+          "w": 90,
+          "x": 239,
+          "y": 313.609375
+        }
+      ],
+      "panel": {
+        "clientHeight": 357,
+        "h": 359,
+        "scrollHeight": 495,
+        "w": 796,
+        "x": 8,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "death375",
+      "buttons": [
+        {
+          "bottom": 630.078125,
+          "h": 44.390625,
+          "text": "新的远征",
+          "w": 92,
+          "x": 25,
+          "y": 585.6875
+        },
+        {
+          "bottom": 630.078125,
+          "h": 44.390625,
+          "text": "复制分享码",
+          "w": 106,
+          "x": 127,
+          "y": 585.6875
+        },
+        {
+          "bottom": 630.078125,
+          "h": 44.390625,
+          "text": "返回大厅",
+          "w": 92,
+          "x": 243,
+          "y": 585.6875
+        }
+      ],
+      "panel": {
+        "clientHeight": 585,
+        "h": 587.078125,
+        "scrollHeight": 585,
+        "w": 359,
+        "x": 8,
+        "y": 54
+      }
+    },
+    {
+      "scenario": "pause375",
+      "buttons": [
+        {
+          "bottom": 247.375,
+          "h": 46,
+          "text": "继续冒险 →",
+          "w": 150.765625,
+          "x": 112.109375,
+          "y": 201.375
+        },
+        {
+          "bottom": 309.375,
+          "h": 44,
+          "text": "设置",
+          "w": 54,
+          "x": 78.5,
+          "y": 265.375
+        },
+        {
+          "bottom": 309.375,
+          "h": 44,
+          "text": "修改器",
+          "w": 66,
+          "x": 142.5,
+          "y": 265.375
+        },
+        {
+          "bottom": 309.375,
+          "h": 44,
+          "text": "返回大厅",
+          "w": 78,
+          "x": 218.5,
+          "y": 265.375
+        }
+      ],
+      "card": {
+        "bottom": 356.375,
+        "h": 302.375,
+        "text": "PAUSED\n休息一下\n\n云上工厂 · 0:00\n击败 0 / 32 · 本关收入 +0 金币\n\n继续冒险 →\n设置\n修改器\n返回大厅\n返回大厅会结束当前关卡；保存状态请查看回执与设置。",
+        "w": 359,
+        "x": 8,
+        "y": 54
+      }
+    },
+    {
+      "scenario": "native4kVerified",
+      "mode": {
+        "fallback": null,
+        "fullscreenStack": [
+          "app",
+          "stage"
+        ],
+        "stageNative": true
+      },
+      "boss": {
+        "display": "none",
+        "font": "28px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 109.59375,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n退出全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3840,
+        "x": 0,
+        "y": 2017.453125
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 0 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "30px",
+        "h": 1984.5,
+        "parent": "hud-shell",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 云上工厂\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 300,
+        "x": 3540,
+        "y": 32.953125
+      },
+      "notice": {
+        "display": "none",
+        "font": "28px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n退出全屏",
+        "w": 351,
+        "x": 0,
+        "y": 2023.453125
+      },
+      "stage": {
+        "display": "flex",
+        "font": "16px",
+        "h": 2160,
+        "parent": "",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 云上工厂\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操作\n收起状态\n退出全屏\n修\n盾\n震\n能\n操作 1 / 6A / D ",
+        "w": 3840,
+        "x": 0,
+        "y": 0
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "24px",
+        "h": 49.59375,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 3840,
+        "x": 0,
+        "y": 2077.453125
+      },
+      "viewport": [
+        3840,
+        2160
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 1984.5,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 3528,
+        "x": 0,
+        "y": 32.953125
+      }
+    },
+    {
+      "scenario": "native1920Verified",
+      "mode": {
+        "fullscreenStack": [
+          "app",
+          "stage"
+        ],
+        "stageNative": true
+      },
+      "boss": {
+        "display": "none",
+        "font": "15.36px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 104,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n退出全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1920,
+        "x": 0,
+        "y": 948.96875
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 0 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "15.36px",
+        "h": 921.9375,
+        "parent": "hud-shell",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 云上工厂\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 268.796875,
+        "x": 1651.09375,
+        "y": 27.03125
+      },
+      "notice": {
+        "display": "none",
+        "font": "15.36px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n退出全屏",
+        "w": 271,
+        "x": 0,
+        "y": 954.96875
+      },
+      "stage": {
+        "display": "flex",
+        "font": "16px",
+        "h": 1080,
+        "parent": "",
+        "text": "金币 0 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 云上工厂\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操作\n收起状态\n退出全屏\n修\n盾\n震\n能\n操作 1 / 6A / D ",
+        "w": 1920,
+        "x": 0,
+        "y": 0
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1920,
+        "x": 0,
+        "y": 1008.96875
+      },
+      "viewport": [
+        1920,
+        1080
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 921.9375,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 1639,
+        "x": 0.09375,
+        "y": 27.03125
+      }
+    },
+    {
+      "scenario": "exitAllNativeFullscreen",
+      "fallback": null,
+      "fullscreenStack": [],
+      "label": "全屏"
+    },
+    {
+      "scenario": "final1366",
+      "boss": {
+        "display": "none",
+        "font": "14px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 104,
+        "parent": "stage has-dom-hud",
+        "text": "暂停\n操作\n收起状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1350,
+        "x": 8,
+        "y": 652.625
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 321 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "block",
+        "font": "14px",
+        "h": 644.625,
+        "parent": "hud-shell",
+        "text": "金币 321 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 天际要塞\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀",
+        "w": 191.234375,
+        "x": 1166.375,
+        "y": 8
+      },
+      "notice": {
+        "display": "block",
+        "font": "14px",
+        "h": 29.59375,
+        "parent": "world-messages",
+        "text": "第 1 幕 · 1/3 · 天际要塞 · 错峰激光门",
+        "w": 249.875,
+        "x": 456.4375,
+        "y": 16
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n收起状态\n全屏",
+        "w": 243,
+        "x": 8,
+        "y": 658.625
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 748.625,
+        "parent": "",
+        "text": "第 1 幕 · 1/3 · 天际要塞 · 错峰激光门\n金币 321 +0\n已保存 · 废料 0 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 天际要塞\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀\n暂停\n操作\n收起状",
+        "w": 1350,
+        "x": 8,
+        "y": 8
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1350,
+        "x": 8,
+        "y": 712.625
+      },
+      "viewport": [
+        1366,
+        768
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 644.625,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 1146,
+        "x": 8.375,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "collapsed1366",
+      "boss": {
+        "display": "none",
+        "font": "14px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "区域守卫",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "controls": {
+        "display": "grid",
+        "font": "16px",
+        "h": 104,
+        "parent": "stage has-dom-hud hud-collapsed",
+        "text": "暂停\n操作\n展开状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1350,
+        "x": 8,
+        "y": 656
+      },
+      "header": {
+        "display": "none",
+        "font": "16px",
+        "h": 0,
+        "parent": "",
+        "text": "✦ 云顶远征CLOUDSPIRE EXPEDITION · v0.10.0总金币 321 · 本地自动保存音效：开暂停 Esc全屏 ↗",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "hud": {
+        "display": "none",
+        "font": "14px",
+        "h": 0,
+        "parent": "hud-shell",
+        "text": "金币 321  +0已保存 · 废料 0 · 核心 +0 · 词条 0第 1 幕 1/3 · 1/9 · 天际要塞突击装甲5 / 5F · 过载0%主 · 基础步枪24 / 24R 换弹1 修 ×02 盾 ×03 震 ×04 能 ×0Q 制式手枪E 战术短刀Q 切枪 · E 近战第 1 幕 1/3 · 1/9 · 天际要塞金币 321  +0QA 无敌",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "notice": {
+        "display": "none",
+        "font": "14px",
+        "h": 0,
+        "parent": "world-messages",
+        "text": "",
+        "w": 0,
+        "x": 0,
+        "y": 0
+      },
+      "quick": {
+        "display": "flex",
+        "font": "16px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "暂停\n操作\n展开状态\n全屏",
+        "w": 243,
+        "x": 8,
+        "y": 662
+      },
+      "stage": {
+        "display": "block",
+        "font": "16px",
+        "h": 752,
+        "parent": "",
+        "text": "暂停\n操作\n展开状态\n全屏\n修\n盾\n震\n能\n操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1350,
+        "x": 8,
+        "y": 8
+      },
+      "touch": [
+        {
+          "h": 0,
+          "key": "KeyA",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyD",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyW",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyS",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyQ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyE",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "Space",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyJ",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyR",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "h": 0,
+          "key": "KeyK",
+          "w": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "tutorial": {
+        "display": "block",
+        "font": "14px",
+        "h": 44,
+        "parent": "combat-controls",
+        "text": "操作 1 / 6A / D 移动一小段；触屏点左右按钮\n×",
+        "w": 1350,
+        "x": 8,
+        "y": 716
+      },
+      "viewport": [
+        1366,
+        768
+      ],
+      "world": {
+        "display": "block",
+        "font": "16px",
+        "h": 648,
+        "parent": "hud-viewport",
+        "text": "",
+        "w": 1152,
+        "x": 107,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "mouseFire1366",
+      "before": "24 / 24",
+      "after": "15 / 24",
+      "holdMs": 1500
+    },
+    {
+      "scenario": "win812",
+      "buttons": [
+        {
+          "bottom": 358,
+          "h": 44.390625,
+          "text": "新的远征",
+          "w": 90,
+          "x": 25,
+          "y": 313.609375
+        },
+        {
+          "bottom": 358,
+          "h": 44.390625,
+          "text": "复制分享码",
+          "w": 104,
+          "x": 125,
+          "y": 313.609375
+        },
+        {
+          "bottom": 358,
+          "h": 44.390625,
+          "text": "返回大厅",
+          "w": 90,
+          "x": 239,
+          "y": 313.609375
+        }
+      ],
+      "panel": {
+        "clientHeight": 357,
+        "h": 359,
+        "scrollHeight": 495,
+        "w": 781,
+        "x": 8,
+        "y": 8
+      }
+    },
+    {
+      "scenario": "win375",
+      "buttons": [
+        {
+          "bottom": 653.875,
+          "h": 44.390625,
+          "text": "新的远征",
+          "w": 135.5,
+          "x": 25,
+          "y": 609.484375
+        },
+        {
+          "bottom": 653.875,
+          "h": 44.390625,
+          "text": "复制分享码",
+          "w": 149.5,
+          "x": 170.5,
+          "y": 609.484375
+        },
+        {
+          "bottom": 708.265625,
+          "h": 44.390625,
+          "text": "返回大厅",
+          "w": 295,
+          "x": 25,
+          "y": 663.875
+        }
+      ],
+      "panel": {
+        "clientHeight": 663,
+        "h": 665.265625,
+        "scrollHeight": 663,
+        "w": 344,
+        "x": 8,
+        "y": 54
+      }
+    },
+    {
+      "scenario": "win4k",
+      "buttons": [
+        {
+          "bottom": 1466.203125,
+          "h": 66.796875,
+          "text": "新的远征",
+          "w": 146,
+          "x": 1493,
+          "y": 1399.40625
+        },
+        {
+          "bottom": 1466.203125,
+          "h": 66.796875,
+          "text": "复制分享码",
+          "w": 174,
+          "x": 1649,
+          "y": 1399.40625
+        },
+        {
+          "bottom": 1466.203125,
+          "h": 66.796875,
+          "text": "返回大厅",
+          "w": 146,
+          "x": 1833,
+          "y": 1399.40625
+        }
+      ],
+      "panel": {
+        "clientHeight": 796,
+        "h": 798.40625,
+        "scrollHeight": 796,
+        "w": 920,
+        "x": 1460,
+        "y": 680.796875
+      },
+      "fonts": {
+        "button": "28px",
+        "heading": "40px",
+        "panel": "28px"
+      }
+    }
+  ],
+  "excludedScenarios": [
+    "fullscreen1920",
+    "4kFullscreenFallback",
+    "4kExpandedLayout",
+    "4kExpandedAfterSyntheticRefusal"
+  ],
+  "exclusionReason": "Exploratory clicks or an unreliable document.fullscreenElement observation; use native CSS pseudo-class samples instead.",
+  "limitations": [
+    "Emulated browser viewports, not physical 4K/mobile devices.",
+    "No multi-touch or two-hour human playtest.",
+    "QA Boss/death/final-win fixtures are not natural nine-stage completion.",
+    "Final native death overlay-host test was observed in the previous runtime, but its raw measurements were not persisted before runtime loss; its screenshot alone is insufficient for a geometry assertion.",
+    "Native screenshot raster dimensions can differ from the emulated viewport; numerical claims use DOM measurements."
+  ]
+}

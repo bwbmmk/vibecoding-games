@@ -1,0 +1,216 @@
+/* Printed expedition cover, illustrated kit index and facing-page mission brief. */
+:root {
+  --cover-print: url("__POSTER_ART__");
+  --talent-print: url("__TALENT_ART__");
+  --kit-print: url("__KIT_ART__");
+  --chapter-print: url("__CHAPTERS_ART__");
+  --flight-paper: #f0e4c7;
+  --flight-ink: #193537;
+  --flight-type: Georgia, "STZhongsong", "Songti SC", "SimSun", serif;
+}
+body:not(.in-combat) {
+  background: #132b2d;
+  color: #f2e6cd;
+  padding: 0 clamp(12px,3vw,58px) 16px;
+}
+body:not(.in-combat) #app {width: min(1480px,100%);margin:auto}
+body:not(.in-combat) header {padding:13px 0 11px;margin:0;border:0;border-bottom:1px solid #a8a58b66}
+header .brand {font-family:var(--flight-type);color:#faefd2;letter-spacing:.12em}
+header .brand b {background:transparent;color:#e5a769;box-shadow:none;border:0;font-size:1.2em}
+header .wallet-note {display:none}
+header .tag {color:#c9be9d;font-size:9px;letter-spacing:.18em}
+header .tools button {background:transparent;border:0;border-radius:0;box-shadow:none;color:#e8dfc6}
+#lobby .lobby-top {display:none}
+#lobby #lobby-route {margin:10px 0 12px}
+#lobby #lobby-route ol {display:flex;gap:1.5rem;margin:0;max-width:100%}
+#lobby #lobby-route li {flex:none;border:0;padding:0;background:none;font-size:12px;color:#b2b9a7}
+#lobby #lobby-route li.current {color:#ffce8a}
+#lobby .hub-grid {display:block}
+#lobby .launch-card {
+  min-height:clamp(370px,33vw,520px);display:flex;align-items:end;
+  padding:clamp(22px,3.6vw,60px);border:0;border-radius:0;clip-path:none;box-shadow:none;
+  background:var(--cover-print) center 46% / cover no-repeat;
+}
+#lobby .hero-shade {background:linear-gradient(90deg,#09282ce8, #12303077 36%,transparent 63%),linear-gradient(0deg,#09222499,transparent 31%)}
+#lobby .launch-copy {width:min(48%,570px);z-index:2}
+#lobby .launch-card .pill {display:inline-block;padding:0 0 4px;background:none;border:0;border-bottom:1px solid #c2a477;border-radius:0;font-size:12px;letter-spacing:.16em;color:#f9d4a0}
+#lobby .launch-card #launch-title {font:800 clamp(40px,4.6vw,75px)/1.06 var(--flight-type);letter-spacing:.035em;margin:14px 0;color:#fff1cc;text-shadow:1px 2px #123237}
+#lobby .launch-card #launch-title em {font:inherit;font-size:.76em;color:#f5bd80;background:none;filter:none}
+#lobby .launch-card p {font-size:14px;line-height:1.5;color:#fff1d7;margin:0 0 17px}
+#lobby #launch-game {width:auto;min-width:155px;display:inline-flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 22px;border:1px solid #f4bf85;border-radius:0;background:#a23e28;color:white;box-shadow:3px 3px 0 #402a22;font-size:16px}
+#lobby #launch-game:hover {background:#bd4f33}
+#lobby #launch-setup {color:#fff0ce;background:transparent;border:0;border-bottom:1px solid #ecd0a3;border-radius:0;margin:0 0 0 14px;padding:8px 0}
+#lobby #launch-setup[hidden] {display:none}
+#lobby .launch-card .character-bay {right:16px;bottom:16px;width:110px;height:100px;border:0;border-radius:0;background:#102c30c4;box-shadow:none}
+#lobby .character-bay .portrait {height:55px}
+#lobby .bay-grid,#lobby .bay-platform {display:none}
+#lobby .launch-foot {left:auto;right:17px;top:15px;bottom:auto;width:auto;background:#193330b8;color:#ffedc8;border:0;padding:4px 8px}
+#lobby .entry-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto;gap:0;background:var(--flight-paper);border:0;margin:0}
+#lobby .entry-grid .entry {
+  display:grid;grid-template-columns:42% 1fr auto;grid-template-rows:auto auto;
+  align-content:center;align-items:center;gap:2px 10px;position:relative;isolation:isolate;
+  min-height:clamp(95px,9vw,145px);padding:8px 16px 8px 6px;margin:0;
+  background:transparent;border:0;border-right:1px solid #998c68;border-radius:0;box-shadow:none;color:var(--flight-ink);overflow:hidden;
+}
+#lobby .entry-grid .entry:last-child {border:0}
+#lobby .entry-grid .entry:is(:hover,:focus-visible) {background:#ddcc9d}
+#lobby .entry-grid .entry::before,#lobby .entry-grid .entry::after {content:none}
+#lobby .kit-print {grid-area:1/1/3/2;align-self:stretch;min-height:72px;background:var(--kit-print) left center / 300% 100% no-repeat;mix-blend-mode:multiply}
+#lobby .entry:nth-child(2) .kit-print {background-position:center}
+#lobby .entry:nth-child(3) .kit-print {background-position:right}
+#lobby .entry-grid .entry strong {grid-area:1/2;align-self:end;color:#263c35;font:800 clamp(19px,1.8vw,30px)/1.25 var(--flight-type);letter-spacing:.08em;margin:0}
+#lobby .entry-grid .entry-desc {grid-area:2/2;align-self:start;color:#4e5849;font-size:12px}
+#lobby .entry-grid .entry-arrow {display:block;position:static;grid-area:1/3/3/4;color:#873c27}
+#lobby .hub-bottom {margin:12px 0 0}
+#lobby .wallet-card,#lobby .more-links {border:0;background:none;box-shadow:none}
+#lobby .more-links button {border:0;background:transparent;color:#ded6b9;box-shadow:none}
+#ex-overlay {background:#10282be8}
+#ex-panel,.menu-dialog {border-radius:1px;border-color:#a4946b;background:#183234;color:#f2e8d0}
+#ex-panel h2,.menu-dialog h2,.card h2 {font-family:var(--flight-type);color:#fff0c8;text-shadow:none}
+#ex-panel:has(.brief-spread),#ex-panel:has(.reward-leaf) {padding:0;width:min(930px,100%);scrollbar-gutter:auto}
+.brief-spread {display:grid;grid-template-columns:40% 1fr;background:var(--flight-paper);color:var(--flight-ink)}
+.chapter-plate {background:var(--chapter-print) left center / 300% 100% no-repeat}
+[data-chapter="1"] .chapter-plate {background-position:center}
+[data-chapter="2"] .chapter-plate {background-position:right}
+.brief-leaf,.reward-leaf {padding:clamp(21px,3.2vw,48px)}
+#ex-panel .brief-leaf h2 {color:#233e3b;font:800 clamp(32px,4vw,56px)/1.15 var(--flight-type);margin:.32em 0}
+.brief-leaf .ex-kicker,.brief-leaf h3 {color:#8b432a}
+.brief-leaf .ex-sub,.brief-leaf p,.brief-leaf .ex-build {color:#3e4f47}
+.brief-leaf .brief-progress {padding:8px 0;border-block:1px solid #b3a782;font:600 13px/1.5 Georgia,serif}
+.brief-leaf .ex-build {display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:none;border:0;padding:0}
+.brief-leaf .ex-build span {color:#394d44;background:none;border:0}
+.brief-leaf .ex-field-note {border-color:#9a4c32;background:#ded2b3;color:#33463a}
+.brief-leaf .ex-field-note b {color:#713b2b}
+#ex-panel .ex-actions button {border-radius:2px}
+.brief-leaf .ex-actions button[data-ex-mission] {color:#fff2d5;background:#91422e;border:1px solid #713b29}
+.brief-leaf .ex-actions button.ex-ghost {color:#344c41;background:transparent;border-color:#8b947a}
+.reward-leaf {background:linear-gradient(90deg,#153234fa,#183436e3 68%,#17323255),var(--cover-print) center/cover}
+.reward-leaf .campaign-talents .ex-card-btn {background:#f0e2c4;border-radius:0;border:1px solid #b9a579;box-shadow:2px 3px 0 #0b2526}
+.reward-leaf .campaign-talents .ex-card-btn strong {font-family:var(--flight-type);color:#24392c}
+.reward-leaf .campaign-talents .ex-card-btn span {color:#485443}
+.reward-leaf .campaign-talents .ex-rarity {color:#813621;background:none}
+#ex-panel:has([data-ex-archive]) .ex-kicker,#ex-panel:has([data-ex-colltab]) .ex-kicker,.menu-dialog .panel-top {border-bottom:1px solid #998865;padding-bottom:8px}
+@media(min-width:901px) and (min-height:521px) {
+ .has-dom-hud .combat-hud {background:linear-gradient(0deg,#102b2de0,#163236 37%,#153032 82%,#132d2ee8),var(--cover-print) 78% bottom/auto 55% no-repeat;border:1px solid #726e51;border-radius:0}
+ .combat-hud .hud-bottom section {background:transparent;border:0;border-top:1px solid #857d5c75;border-radius:0;box-shadow:none;padding:10px 2px}
+ .combat-hud .hud-bottom section>b {font-family:Georgia,"SimSun",serif}
+}
+@media(max-width:700px) {
+ #lobby .launch-card {min-height:390px;padding:22px 18px;background-position:63% center}
+ #lobby .launch-copy {width:88%}
+ #lobby .hero-shade {background:linear-gradient(0deg,#0b2428ef,transparent 82%),linear-gradient(90deg,#122d3090,transparent 77%)}
+ #lobby .launch-card .character-bay {display:none}
+ #lobby #launch-setup {margin-left:9px;font-size:11px}
+ #lobby #launch-game {min-width:120px;padding:10px 13px}
+ #lobby .entry-grid .entry {grid-template-columns:1fr;grid-template-rows:60px auto;gap:3px;min-height:98px;padding:4px;text-align:center}
+ #lobby .entry-grid .kit-print {grid-area:1/1;min-height:0;width:84px;justify-self:center;max-width:100%}
+ #lobby .entry-grid .entry strong {grid-area:2/1;font-size:17px}
+ #lobby .entry-grid .entry-desc,#lobby .entry-grid .entry-arrow {display:none}
+}
+@media(max-width:610px){
+ .brief-spread {display:block}
+ .chapter-plate {height:100px;background-size:300% auto;background-position-y:41%}
+ .brief-leaf,.reward-leaf {padding:18px}
+ #ex-panel .brief-leaf h2 {font-size:30px}
+ #lobby #lobby-route ol {gap:1em}
+}
+/* Let the cover and the tool illustrations keep their natural silhouettes. */
+@media(min-width:701px){
+ #lobby .launch-card {background-position:center 25%}
+ #lobby .kit-print {align-self:center;justify-self:center;width:min(100%,106px);min-height:0;aspect-ratio:1}
+ #lobby .entry-grid .entry {grid-template-columns:38% 1fr auto}
+}
+#lobby .kit-print {mask-image:radial-gradient(ellipse 62% 52%,black 53%,transparent 99%)}
+#lobby .launch-card .character-bay {display:none} /* The equipped model is displayed in the loadout below. */
+#lobby #lobby-route li {padding-left:14px}
+#lobby #lobby-route li:before {top:50%;margin-top:-3px}
+.brief-leaf .ex-build b {color:#79402c}
+#ex-panel .brief-leaf .ex-actions {position:static;margin:18px 0 0;padding:12px 0 0;border-top:1px solid #ad9f7c;background:none;box-shadow:none}
+#ex-panel .brief-leaf [data-ex-mission] {background:#92452d!important;color:#fff4d7!important;border-color:#783721!important;box-shadow:none!important;text-shadow:none}
+#ex-panel .brief-leaf [data-ex-home] {background:none!important;color:#395144!important;border:1px solid #88907b!important;box-shadow:none}
+#ex-panel:has([data-ex-colltab]),#ex-panel:has([data-ex-archive]),#menu-dialog {--object-position:left}
+#ex-panel:has([data-ex-archive]) {--object-position:center}
+#menu-dialog {--object-position:right}
+#menu-dialog .panel-top {position:relative;z-index:1}
+#ex-panel:has([data-ex-colltab]) h2,#ex-panel:has([data-ex-archive]) h2,#menu-dialog #panel-heading {
+ position:relative;isolation:isolate;display:flex;align-items:center;min-height:84px;
+ margin:8px 0 16px;padding:10px 150px 10px 22px;background:#e9dcb9;color:#233e38;
+ font:800 clamp(26px,3vw,44px)/1.15 var(--flight-type);text-shadow:none;
+}
+#ex-panel:has([data-ex-colltab]) h2::after,#ex-panel:has([data-ex-archive]) h2::after,#menu-dialog #panel-heading::after {
+ content:"";position:absolute;right:12px;inset-block:0;width:110px;background:var(--kit-print) var(--object-position) center/300% auto no-repeat;
+ mix-blend-mode:multiply;mask-image:radial-gradient(ellipse,black 45%,transparent 75%);pointer-events:none;
+}
+#ex-panel .ex-row {border-radius:0;border-width:0 0 1px;background:transparent;box-shadow:none}
+#menu-dialog .setting-row {border-radius:0;box-shadow:none;background:transparent;border:0;border-bottom:1px solid #75837477}
+#overlay .card {border-radius:1px;background:linear-gradient(95deg,#132e34fc 23%,#18302ee8 61%,#19353695),var(--cover-print) 80% center/cover}
+@media(max-width:480px){
+ #menu-dialog #panel-heading {min-height:65px;padding-left:12px;padding-right:88px}
+ #menu-dialog #panel-heading::after {width:76px}
+}
+/* Illustrated talent entries use the same printed index as the equipment menu. */
+.reward-leaf .campaign-talents {gap:2px;background:#b8aa88}
+.reward-leaf .campaign-talents .ex-card-btn {
+ display:grid;grid-template-columns:78px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;
+ padding:12px;border:0;box-shadow:none;min-height:120px;background:#f0e4c8;
+}
+.reward-leaf .campaign-talents .ex-card-btn:hover {background:#ffefca}
+.reward-leaf .campaign-talents .ex-card-btn::before {
+ content:"";position:static;grid-column:1;grid-row:1/5;align-self:center;width:100%;height:auto;aspect-ratio:1;
+ background:var(--talent-print) left center / 300% 100% no-repeat;mix-blend-mode:multiply;opacity:1;
+ mask-image:radial-gradient(ellipse,black 57%,transparent 77%);
+}
+.reward-leaf [data-ex-boon="armor"]::before,.reward-leaf [data-ex-boon="guard"]::before {background-position:center!important}
+.reward-leaf [data-ex-boon="energy"]::before {background-position:right!important}
+.reward-leaf .ex-card-btn>* {grid-column:2}
+.reward-leaf .campaign-talents .ex-card-btn::after {content:none}
+.reward-leaf .campaign-talents .ex-rarity {padding:0;border:0;font-size:11px;text-align:left;letter-spacing:.06em}
+.reward-leaf .campaign-talents .ex-boon-preview {padding:4px 0 0;background:none;border:0;border-radius:0;color:#5d432c;font-size:12px}
+.reward-leaf .ex-actions {position:static;margin:16px 0 0;background:none;box-shadow:none;padding:0;border:0}
+@media(max-width:610px) {
+ .reward-leaf .campaign-talents {grid-template-columns:1fr}
+ .reward-leaf .campaign-talents .ex-card-btn {grid-template-columns:60px 1fr;min-height:86px}
+}
+.flight-market .ex-cards {grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:6px}
+.flight-market .ex-card-btn {border:0;border-left:3px solid #caa370;border-radius:0;background:#f0e3c5;color:#243a35;box-shadow:none;gap:5px;padding:12px;animation:none}
+.flight-market .ex-card-btn strong,.flight-market .ex-card-btn b {color:#663922}
+.flight-market .ex-card-btn span {font-size:13px;color:#425347}
+.flight-market .ex-card-btn:disabled {opacity:.74}
+.flight-market .ex-card-btn::before,.flight-market .ex-card-btn::after {display:none}
+.flight-market h3 {margin:18px 0 4px;color:#ffe2b1}
+.flight-market p {margin:4px 0 10px;color:#e2e2cb}
+.flight-market details {margin:9px 0}
+.flight-market summary {cursor:pointer;color:#ffe0ac;padding:8px}
+.flight-market .ex-actions {position:sticky;bottom:0;background:#193333;padding:8px}
+.flight-market [data-flight-depart] {background:#92452d;color:#fff6dd}
+
+.flight-market .flight-gear-art {position:relative;height:42px;display:block;border-bottom:1px solid #b6a98a;background:linear-gradient(100deg,#c9b89055,transparent)}
+.flight-market .flight-gear-art svg {height:100%;width:85px;image-rendering:pixelated}
+
+.flight-market .ex-card-btn[data-plate]:not([data-plate=""])::after {content:"";display:block;position:absolute;right:6px;top:5px;left:auto;bottom:auto;width:37px;height:37px;transform:none;pointer-events:none;background:var(--talent-print) left center/300% 100%;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse,black 52%,transparent 78%)}
+.flight-market .ex-card-btn[data-plate="armor"]::after {background-position:center!important}
+.flight-market .ex-card-btn[data-plate="cell"]::after {background-position:right!important}
+.flight-market .ex-card-btn:not([data-plate=""]) strong {padding-right:31px;min-height:24px}
+
+:root{--sky-room-atlas:url("__SKY_DISTRICTS_ART__")}
+.district-print{position:relative;overflow:hidden;container-type:size;background:#233e43}
+.district-print::before{content:"";position:absolute;left:50%;top:50%;width:max(100cqw,177.8cqh);height:max(100cqh,56.25cqw);transform:translate(-50%,-50%);background-image:var(--sky-room-atlas);background-size:300% 300%;background-position:var(--district-x) var(--district-y)}
+.market-mast{position:relative;isolation:isolate;overflow:hidden;padding:22px clamp(16px,4vw,38px);margin-bottom:14px;border-block:2px solid #bea16c;text-align:left}
+.market-mast .district-print,.market-mast::after{position:absolute;inset:0;z-index:-2}
+.market-mast::after{content:"";z-index:-1;background:linear-gradient(90deg,#142521ed 0%,#142521ba 32%,#172e380d 83%)}
+#ex-panel .market-mast h2{margin:5px 0;color:#fff1cd;text-shadow:0 2px 3px #152527}
+#ex-panel .market-mast .ex-kicker{color:#fedb97}
+
+#game{image-rendering:auto}
+:root{--panorama-0:url("__PANORAMA_0__");
+--panorama-1:url("__PANORAMA_1__");
+--panorama-2:url("__PANORAMA_2__");
+--panorama-3:url("__PANORAMA_3__");
+--panorama-4:url("__PANORAMA_4__");
+--panorama-5:url("__PANORAMA_5__");
+--panorama-6:url("__PANORAMA_6__");
+--panorama-7:url("__PANORAMA_7__");
+--panorama-8:url("__PANORAMA_8__");
+--panorama-interior:url("__PANORAMA_INTERIOR__")}
+
+.in-annex #tutorial-bar,.in-annex .hud-notice{visibility:hidden}

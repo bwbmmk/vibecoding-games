@@ -1,0 +1,267 @@
+{
+  "date": "2026-10-28",
+  "method": "Visible QA controls on isolated localhost 8813; read-only DOM observations; samples include intermediate builds identified by content hash.",
+  "observations": [
+    {
+      "backgroundInert": true,
+      "diagnostic": {
+        "build": "build:2026-10-27T00:00:00.000Z sha256:ab795153275d",
+        "capabilities": {
+          "blob": false,
+          "dialog": false,
+          "fileReader": true
+        },
+        "errors": [],
+        "failed": false,
+        "schema": 1,
+        "status": {
+          "run": null,
+          "saveWriteLocked": false,
+          "state": "title",
+          "storageAvailable": true
+        },
+        "viewport": {
+          "dpr": 1,
+          "height": 768,
+          "width": 1366
+        }
+      },
+      "diagnosticVisible": true,
+      "dialogClass": "menu-dialog dialog-fallback",
+      "exportStatus": "下载API不可用，请手动复制下方存档文本并另存为JSON。",
+      "exportVersion": 4,
+      "exportVisible": true,
+      "scenario": "fallback-settings"
+    },
+    {
+      "applyEnabled": true,
+      "preview": "待导入：金币 321，解锁 1 / 12，装备 10 件。确认后替换本地进度。",
+      "scenario": "paste-preview",
+      "wallet": "总金币 0 · 本地自动保存"
+    },
+    {
+      "applyEnabled": false,
+      "preview": "导入文件无效，当前存档未修改。",
+      "scenario": "invalid-paste",
+      "wallet": "总金币 0 · 本地自动保存"
+    },
+    {
+      "backgroundInert": false,
+      "focus": "",
+      "open": false,
+      "scenario": "escape-restores"
+    },
+    {
+      "buttons": [
+        {
+          "height": 44,
+          "text": "重新载入最近保存",
+          "width": 142
+        },
+        {
+          "height": 44,
+          "text": "复制诊断信息",
+          "width": 114
+        },
+        {
+          "height": 44,
+          "text": "导出本地原始存档",
+          "width": 142
+        }
+      ],
+      "diagnostic": {
+        "build": "build:2026-10-27T00:00:00.000Z sha256:4ee3ca45d6ae",
+        "capabilities": {
+          "blob": false,
+          "dialog": false,
+          "fileReader": true
+        },
+        "errors": [
+          {
+            "kind": "frame",
+            "message": "QA render failure",
+            "name": "Error"
+          }
+        ],
+        "failed": true,
+        "schema": 1,
+        "status": {
+          "run": {
+            "phase": "combat",
+            "stageIndex": 0,
+            "status": "active"
+          },
+          "saveWriteLocked": false,
+          "state": "paused",
+          "storageAvailable": true
+        },
+        "viewport": {
+          "dpr": 1,
+          "height": 768,
+          "width": 1366
+        }
+      },
+      "scenario": "combat-frame-failure",
+      "visible": true
+    },
+    {
+      "errorHidden": true,
+      "hub": "远征进行中第 1 幕 · 1/3 · 第 1/9 关废料 0核心 +0继续远征收藏放弃",
+      "scenario": "reload-after-frame-failure"
+    },
+    {
+      "scenario": "resume-boundary",
+      "stage": "第 1 幕 1/3 · 1/9 · 熔岩管线",
+      "stageHidden": false
+    },
+    {
+      "diagnostic": {
+        "build": "build:2026-10-27T00:00:00.000Z sha256:4ee3ca45d6ae",
+        "capabilities": {
+          "blob": true,
+          "dialog": true,
+          "fileReader": true
+        },
+        "errors": [
+          {
+            "kind": "unhandledrejection",
+            "message": "QA async failure",
+            "name": "Error"
+          }
+        ],
+        "failed": true,
+        "schema": 1,
+        "status": {
+          "run": {
+            "phase": "combat",
+            "stageIndex": 0,
+            "status": "active"
+          },
+          "saveWriteLocked": false,
+          "state": "paused",
+          "storageAvailable": true
+        },
+        "viewport": {
+          "dpr": 1,
+          "height": 768,
+          "width": 1366
+        }
+      },
+      "scenario": "promise-failure",
+      "status": "诊断信息已复制。"
+    },
+    {
+      "errorVisible": true,
+      "focus": "runtime-reload",
+      "menuOpen": false,
+      "scenario": "native-dialog-global-error"
+    },
+    {
+      "buttons": [
+        {
+          "bottom": 452.828125,
+          "h": 44,
+          "text": "重新载入最近保存",
+          "w": 142,
+          "x": 33,
+          "y": 408.828125
+        },
+        {
+          "bottom": 452.828125,
+          "h": 44,
+          "text": "复制诊断信息",
+          "w": 114,
+          "x": 183,
+          "y": 408.828125
+        },
+        {
+          "bottom": 504.828125,
+          "h": 44,
+          "text": "导出本地原始存档",
+          "w": 142,
+          "x": 33,
+          "y": 460.828125
+        }
+      ],
+      "scenario": "recovery375",
+      "viewport": [
+        360,
+        812
+      ]
+    },
+    {
+      "buttons": [
+        {
+          "bottom": 248.6875,
+          "h": 44,
+          "text": "重新载入最近保存",
+          "w": 142,
+          "x": 61.5,
+          "y": 204.6875
+        },
+        {
+          "bottom": 248.6875,
+          "h": 44,
+          "text": "复制诊断信息",
+          "w": 114,
+          "x": 211.5,
+          "y": 204.6875
+        },
+        {
+          "bottom": 248.6875,
+          "h": 44,
+          "text": "导出本地原始存档",
+          "w": 142,
+          "x": 333.5,
+          "y": 204.6875
+        }
+      ],
+      "scenario": "recovery812",
+      "viewport": [
+        797,
+        375
+      ]
+    },
+    {
+      "diagnostic": {
+        "build": "build:2026-10-27T00:00:00.000Z sha256:1d8302fb6209",
+        "capabilities": {
+          "blob": false,
+          "dialog": false,
+          "fileReader": true
+        },
+        "errors": [
+          {
+            "kind": "boot",
+            "message": "QA boot failure",
+            "name": "Error"
+          }
+        ],
+        "failed": true,
+        "schema": 1,
+        "status": {
+          "run": null,
+          "saveWriteLocked": false,
+          "state": "title",
+          "storageAvailable": true
+        },
+        "viewport": {
+          "dpr": 1,
+          "height": 375,
+          "width": 812
+        }
+      },
+      "scenario": "boot-failure",
+      "visible": true
+    },
+    {
+      "errorParent": "app",
+      "errorVisible": true,
+      "menuOpen": false,
+      "nativeStack": [
+        "app"
+      ],
+      "scenario": "fullscreen-menu-failure"
+    }
+  ]
+}

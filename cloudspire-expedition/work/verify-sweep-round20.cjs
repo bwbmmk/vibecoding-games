@@ -1,0 +1,32 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{makeGame}=require('./harness-v050.cjs');let groups=0;
+function test(name,fn){fn();groups++;console.log('PASS '+name)}
+const g=makeGame();g.run('begin(0)');
+for(const [name,b,t,expected] of [
+ ['right',{previousX:0,previousY:10,x:40,y:10,w:2,h:2},{x:15,y:8,w:12,h:12},true],
+ ['left',{previousX:40,previousY:10,x:0,y:10,w:2,h:2},{x:15,y:8,w:12,h:12},true],
+ ['down',{previousX:10,previousY:0,x:10,y:40,w:2,h:2},{x:8,y:15,w:12,h:12},true],
+ ['up',{previousX:10,previousY:40,x:10,y:0,w:2,h:2},{x:8,y:15,w:12,h:12},true],
+ ['diagonal',{previousX:0,previousY:0,x:40,y:40,w:2,h:2},{x:17,y:17,w:6,h:6},true],
+ ['diagonal bbox false positive rejected',{previousX:0,previousY:0,x:40,y:40,w:2,h:2},{x:30,y:1,w:3,h:3},false],
+ ['parallel miss',{previousX:0,previousY:10,x:40,y:10,w:2,h:2},{x:15,y:13,w:12,h:12},false],
+ ['edge tangent rejected',{previousX:0,previousY:10,x:40,y:10,w:2,h:2},{x:15,y:12,w:12,h:12},false],
+ ['stationary overlap',{x:10,y:10,w:2,h:2},{x:9,y:9,w:8,h:8},true],
+ ['stationary miss',{x:10,y:10,w:2,h:2},{x:20,y:20,w:8,h:8},false],
+ ['spawn has no origin-to-muzzle ghost ray',{x:100,y:10,w:2,h:2},{x:50,y:8,w:12,h:12},false]
+ ])test(name,()=>assert.equal(g.run(`playerProjectileHits(${JSON.stringify(b)},${JSON.stringify(t)})`),expected));
+test('travel order does not mutate roster, dead/hit targets excluded',()=>{g.run("boss.active=false;enemies=[{id:2,x:30,y:8,w:4,h:8},{id:1,x:10,y:8,w:4,h:8},{id:3,x:20,y:8,w:4,h:8,dead:true}];var b={previousX:0,previousY:10,x:40,y:10,w:2,h:2,hitSet:new Set()}");assert.equal(g.run('playerProjectileTargets(b).map(e=>e.id).join()'),'1,2');assert.equal(g.run('enemies.map(e=>e.id).join()'),'2,1,3');g.run('b.hitSet.add(1)');assert.equal(g.run('playerProjectileTargets(b).map(e=>e.id).join()'),'2')});
+test('boss and enemies share contact order for both piercing and one-use shots',()=>{g.run("boss={active:true,dead:false,x:15,y:8,w:10,h:10};b.hitSet.clear();b.pierce=false");assert.equal(g.run("playerProjectileTargets(b).map(e=>e===boss?'boss':e.id).join()"),'1,boss,2');g.run('b.pierce=true');assert.equal(g.run("playerProjectileTargets(b).map(e=>e===boss?'boss':e.id).join()"),'1,boss,2')});
+function arena(){const h=makeGame();h.run("begin(0);enemies=[];hazards=[];pickups=[];checkpoints=[];rogueDirector.waves=[];boss.dead=true;rogueDirector.warnings=[];var target=spawnEnemy('walker',player.x+110,208,0);target.cool=999;var b=rogueAttackSpawn(target.x-4,target.y+10,0,1800,1,1,'straight',{pierce:false});");return h}
+test('real update hits crossed target once, without extra dt integration',()=>{const h=arena();h.run('var hp=target.hp;update(1/60)');assert.equal(h.run('hp-target.hp'),1);assert.equal(h.run('b.hitSet.has(target.id)'),true);assert.equal(h.run('b.life<=0'),true);assert.ok(Math.abs(h.run('b.x-b.previousX')-30)<1e-8);h.run('update(1/60)');assert.equal(h.run('hp-target.hp'),1)});
+test('real nonpiercing hits nearer target despite farther roster first',()=>{const h=arena();h.run('var farther=spawnEnemy("walker",target.x+12,208,0);farther.cool=999;enemies=[farther,target];var hp=target.hp,other=farther.hp;update(1/60)');assert.equal(h.run('hp-target.hp'),1);assert.equal(h.run('other-farther.hp'),0)});
+test('real piercing hits two distinct targets in one frame only once each',()=>{const h=arena();h.run('b.pierce=true;var farther=spawnEnemy("walker",target.x+12,208,0);farther.cool=999;enemies=[farther,target];var hp=target.hp,other=farther.hp;update(1/60)');assert.equal(h.run('hp-target.hp'),1);assert.equal(h.run('other-farther.hp'),1);h.run('update(1/60)');assert.equal(h.run('hp-target.hp'),1)});
+test('paused bullets do not advance or acquire contacts',()=>{const h=arena();h.run('pause();var snap=JSON.stringify(b);update(.5)');assert.equal(h.run('JSON.stringify(b)===snap'),true)});
+test('dormant anchor mine cannot acquire swept enemy hits',()=>{const h=arena();h.run('b.rogueDormant=true;var hp=target.hp;update(1/60)');assert.equal(h.run('hp-target.hp'),0)});
+test('boss sweep uses actual mitigation and only one hit',()=>{const h=arena();h.run('enemies=[];boss.active=true;boss.dead=false;boss.x=player.x+110;boss.y=182;boss.hp=100;boss.max=100;b.x=boss.x-4;b.y=boss.y+20;b.vx=4200;b.vy=0;var hp=boss.hp;update(1/60)');assert.ok(h.run('boss.hp<hp'));assert.equal(h.run("b.hitSet.has('boss')"),true)});
+for(const bossFirst of [true,false])for(const pierce of [true,false])test('real rail '+(pierce?'pierces':'stops')+' '+(bossFirst?'boss-first':'enemy-first'),()=>{
+ const h=arena();h.run(`boss.active=true;boss.dead=false;boss.hp=100;boss.max=100;boss.y=182;boss.x=player.x+110;target.x=boss.x+${bossFirst?60:-30};target.y=208;target.min=target.x;target.max=target.x;target.hp=100;var firstX=Math.min(boss.x,target.x);b.x=firstX-6;b.y=220;b.vx=7200;b.vy=0;b.dmg=4;b.rogueWeaponId='rail';b.pierce=${pierce};var order=[];const hook=rogueOnProjectileHit;rogueOnProjectileHit=function(b,e){order.push({who:e===boss?'boss':'enemy',dmg:b.lastImpactDamage});return hook(b,e)};update(1/60);`);
+ const order=JSON.parse(h.run('JSON.stringify(order)'));assert.equal(order[0].who,bossFirst?'boss':'enemy');assert.equal(order.length,pierce?2:1);assert.ok(Math.abs(order[0].dmg-4)<1e-7);if(pierce)assert.ok(Math.abs(order[1].dmg-3.28)<1e-7);
+});
+test('boss kill cleanup cannot hit dead summons later in the same sweep',()=>{const h=arena();h.run("boss.active=true;boss.dead=false;boss.hp=.1;boss.x=player.x+110;boss.y=182;target.x=boss.x+60;target.y=208;target.min=target.x;target.max=target.x;target.archetypeSummon=true;b.x=boss.x-6;b.y=220;b.vx=7200;b.vy=0;b.dmg=4;b.pierce=true;var count=0;const hook=rogueOnProjectileHit;rogueOnProjectileHit=function(b,e){if(e===target)count++;return hook(b,e)};update(1/60)");assert.equal(h.run('boss.dead'),true);assert.equal(h.run('count'),0)});
+test('fixed reproducer shares initial state and endpoint but now deals one needle hit',()=>{const a=JSON.parse(fs.readFileSync(path.join(__dirname,'../outputs/history/round20-tunnel-before.json'))),b=JSON.parse(fs.readFileSync(path.join(__dirname,'../outputs/history/round20-tunnel-after.json')));assert.deepEqual(a.initial,b.initial);assert.deepEqual(a.end,b.end);assert.equal(a.damage,0);assert.ok(Math.abs(b.damage-.85)<1e-8);assert.equal(b.hit,true)});
+console.log(groups+' swept projectile geometry / real update / ordering / lifecycle groups passed');

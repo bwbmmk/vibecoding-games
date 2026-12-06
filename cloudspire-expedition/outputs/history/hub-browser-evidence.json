@@ -1,0 +1,235 @@
+{
+  "artifact": "9f4b6c2d67b7b81bb3aa37a40d35d710e5950e7d9b8ba9d5c062fa9ba0e0155d",
+  "scope": "Local QA UI actions and emulated dimensions; observations include earlier builds and named final rechecks. Not physical touch, natural run completion, or audio listening.",
+  "observations": [
+    {
+      "build": "build:2026-10-27T00:00:00.000Z sha256:b90020a989a5",
+      "case": "collection",
+      "dialog": "true",
+      "focused": "主武器",
+      "models": 24
+    },
+    {
+      "case": "archives-codex-return",
+      "heading": "档案"
+    },
+    {
+      "case": "abandon-escape",
+      "paused": "远征暂停"
+    },
+    {
+      "case": "abandon-write-failure",
+      "heading": "结算写入失败"
+    },
+    {
+      "case": "abandon-retry",
+      "text": "远征结束\n本局结束\n\n本局词条与改装已清空，核心与金币保留。\n\n种子\n28110\n分享码\nR1-lou-S-ass\n难度\n标准\n阶段\n第 1 幕 · 1/9\n核心\n+0\n废料\n35\n金币折算\n+7\n本局构筑\n无词条\n新的远征\n复制分享码\n返回大厅"
+    },
+    {
+      "case": "new-run-after-retry",
+      "escapePause": "远征暂停",
+      "hud": "金币 7 +0\n已保存 · 废料 35 · 核心 +0 · 词条 0\n第 1 幕 1/3 · 1/9 · 云上工厂\n突击装甲\n5 / 5\nF · 过载\n0%\n主 · 基础步枪\n24 / 24\nR 换弹\n1 修 ×0\n2 盾 ×0\n3 震 ×0\n4 能 ×0\nQ 制式手枪\nE 战术短刀"
+    },
+    {
+      "case": "lobby1366",
+      "h": 768,
+      "nav": [
+        {
+          "h": 501.03125,
+          "text": "◈远征选择装甲、初始武器与难度，开始或继续本局。↗",
+          "w": 154
+        },
+        {
+          "h": 501.03125,
+          "text": "▣收藏查看独立模型，解锁武器与装甲。↗",
+          "w": 154
+        },
+        {
+          "h": 344.296875,
+          "text": "▤档案最近远征、战绩、图鉴与成就。↗",
+          "w": 154
+        },
+        {
+          "h": 344.296875,
+          "text": "☷设置音频、键位、引导、存档和诊断。↗",
+          "w": 154
+        }
+      ],
+      "overflow": false,
+      "w": 1366
+    },
+    {
+      "actions": [
+        {
+          "h": 44.390625,
+          "t": "开始远征"
+        },
+        {
+          "h": 44.390625,
+          "t": "继续当前远征"
+        },
+        {
+          "h": 44.390625,
+          "t": "取消"
+        }
+      ],
+      "case": "setup375",
+      "h": 812,
+      "overflow": false,
+      "panel": {
+        "h": 750,
+        "w": 344
+      },
+      "w": 375
+    },
+    {
+      "actions": [
+        {
+          "h": 44.390625,
+          "t": "开始远征"
+        },
+        {
+          "h": 44.390625,
+          "t": "继续当前远征"
+        },
+        {
+          "h": 44.390625,
+          "t": "取消"
+        }
+      ],
+      "case": "setup812",
+      "h": 375,
+      "overflow": true,
+      "panel": {
+        "h": 359,
+        "w": 760
+      },
+      "w": 812
+    },
+    {
+      "case": "fatal-tab-copy",
+      "focused": "runtime-copy"
+    },
+    {
+      "case": "fatal-tab-export",
+      "focused": "runtime-export"
+    },
+    {
+      "case": "fatal-tab-wrap",
+      "focused": "runtime-reload"
+    },
+    {
+      "case": "fatal-shift-tab",
+      "focused": "runtime-export"
+    },
+    {
+      "case": "fixed-lobby812",
+      "h": 375,
+      "nav": [
+        {
+          "h": 141.171875,
+          "w": 245
+        },
+        {
+          "h": 118.78125,
+          "w": 245
+        },
+        {
+          "h": 118.78125,
+          "w": 245
+        },
+        {
+          "h": 118.78125,
+          "w": 245
+        }
+      ],
+      "overflow": false,
+      "w": 812
+    },
+    {
+      "case": "fixed-lobby1366",
+      "h": 768,
+      "nav": [
+        {
+          "h": 118.78125,
+          "t": "◈远征选择装甲、初始武器与难度，开始或继续本局。↗",
+          "w": 290
+        },
+        {
+          "h": 118.78125,
+          "t": "▣收藏查看独立模型，解锁武器与装甲。↗",
+          "w": 290
+        },
+        {
+          "h": 118.78125,
+          "t": "▤档案最近远征、战绩、图鉴与成就。↗",
+          "w": 290
+        },
+        {
+          "h": 118.78125,
+          "t": "☷设置音频、键位、引导、存档和诊断。↗",
+          "w": 290
+        }
+      ],
+      "overflow": false,
+      "w": 1366
+    },
+    {
+      "case": "final-setup375",
+      "h": 812,
+      "overflow": false,
+      "panelWidth": 344,
+      "w": 375
+    },
+    {
+      "case": "final-setup812",
+      "h": 375,
+      "overflow": false,
+      "panelWidth": 760,
+      "w": 812
+    },
+    {
+      "case": "lobby1920",
+      "h": 1080,
+      "overflow": false,
+      "w": 1920
+    },
+    {
+      "case": "setup4K",
+      "h": 2160,
+      "overflow": false,
+      "panelWidth": 760,
+      "w": 3840
+    },
+    {
+      "actions": [
+        {
+          "bottom": 303.609375,
+          "h": 44.390625,
+          "t": "开始远征"
+        },
+        {
+          "bottom": 358,
+          "h": 44.390625,
+          "t": "继续当前远征"
+        },
+        {
+          "bottom": 358,
+          "h": 44.390625,
+          "t": "取消"
+        }
+      ],
+      "case": "final-setup812-post-css",
+      "h": 375,
+      "overflow": false,
+      "panelWidth": 760,
+      "w": 812
+    },
+    {
+      "case": "modifier-password-unlock",
+      "fields": "永久资产\n\n大厅可修改金币、核心、解锁与两级研究；修改前保留备份。\n\n总金币\n核心\n研究（每项两级）\n初始装甲 0–2\n开局重掷 0–2\n废料回收 0–2\n 解锁全部武器\n 解锁全部装甲\n应用并保存永久修改",
+      "roundDisabled": true,
+      "savedValueChanges": false
+    }
+  ]
+}

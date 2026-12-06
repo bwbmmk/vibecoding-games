@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-27",
+  "artifactSha256": "795141681814ec0ba5527736b9b10c81a53355fa72cdb998ae409cf512a7bd3b",
+  "flowGroups": 10,
+  "storageGroups": 19,
+  "secondaryVariants": 24,
+  "engineeringChecks": 10,
+  "legacy": {
+    "passed": 43,
+    "total": 66,
+    "newFailures": [],
+    "removed": []
+  },
+  "browser": {
+    "origin": "http://127.0.0.1:8811",
+    "syntheticFixtures": true,
+    "normalReward": {
+      "seed": 27102,
+      "names": [
+        "狂热",
+        "汲能弹头",
+        "黑市折扣"
+      ],
+      "sameAfterReload": true
+    },
+    "shop": {
+      "before": 500,
+      "after": 450,
+      "powerMod": 1,
+      "retainedAfterReload": true
+    },
+    "finalBoss": {
+      "coresBeforeSettlement": 8,
+      "coresAfter": 43,
+      "coins": 20,
+      "scrap": 100,
+      "failureRetried": true,
+      "refreshNoDuplicate": true,
+      "finalBuildHeader": "第3幕3/3，第9/9关"
+    },
+    "warnings": [],
+    "errors": [],
+    "screenshots": [
+      "run-flow-reward.png",
+      "run-flow-shop.png",
+      "run-flow-finish-failure.png",
+      "run-flow-finish-success.png"
+    ]
+  },
+  "scopeLimit": "Controlled VM/browser fixture paths; no natural run, mobile/4K or human-playtest claim"
+}

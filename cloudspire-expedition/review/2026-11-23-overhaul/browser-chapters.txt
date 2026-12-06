@@ -1,0 +1,10 @@
+Web Audio master peak 0.016436804085969925 paused peak 0
+All 9 controlled mission screens; all 3 real boss-mode transitions; touch evade and narrow layout {
+  width: 375,
+  doc: 375,
+  x: 280.375,
+  y: 395.40625,
+  size: 56,
+  visible: true
+}
+{"errors":[]}

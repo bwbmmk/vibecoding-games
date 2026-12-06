@@ -1,0 +1,22 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {sha256} from './lib/build-core.mjs';
+const root=path.resolve(import.meta.dirname,'..'),out=path.join(root,'outputs');
+const report=JSON.parse(fs.readFileSync(path.join(root,'review/save-v4-verify.json'),'utf8'));
+const manifest=JSON.parse(fs.readFileSync(path.join(out,'横版射击Demo.html.build.json'),'utf8'));
+if(report.artifactSha256!==manifest.artifactSha256||!report.engineering.ok||report.artifactChanges.length||report.total!==65||report.removedChecks.length)throw Error('Evidence incomplete or stale');
+const title='2026-10-27 · Phase 0 存档与提交首批';
+const docs=['更新记录.md','验证记录.md','操作指南.md','试玩说明.md','迭代优化记录.md','评测整改记录.md'];
+for(const name of docs)if(fs.readFileSync(path.join(out,name),'utf8').includes(title))throw Error('Already recorded');
+const entry=`\n\n## ${title}\n\n将存档归一化/迁移/读写/恢复移至唯一模块，统一启动入口；兼容纯v4档，旧v2/v3/钱包先备份原文，按历史价格退款且不重复。坏档/未来版本锁定原文；恢复主档失败保留既有正常备份。收藏解锁、研究、局末结算使用候选提交，写失败不扣款/发奖，结算可重试；开新局失败回滚。修正换装初始HP，护卫原+1被动保留。\n\n用户明确挑战为标准首胜后解锁；重掷研究由Sol选2级、每级+1开局重掷，三项研究上限均2级。工程10项、存档19组、实际v4局内3级改装下24种副武器伤害/装填/上限/刷新保留，以及既有肉鸽6组通过。全量${report.passed}/${report.total}，23项未通过：21旧失败+2旧永久9级夹具冲突；原失败与非零退出保留，不声称全绿。浏览器合成档实测迁移40→60不重复、纯v4加载、坏档保护提示、最新准备面板/种子27101开局刷新继续，warn/error为空。\n\nAI实际贡献：Sol完成源码拆分、迁移/提交修复、研究/难度规则、19组存档与24种副武器专项、全量验证和浏览器/同步；Astra只读审计发现5项备份/旧钱包/通知问题及换装HP问题，独立复核build:check、19组存档与6组流程并提出新局内武器补测；equipment_art/rogue_director未调用，DeepSeek本轮无资源任务、未调用。\n\n仍未完成：奖励/路线/商店尚未全部事务化或保存待选阶段，刷新可能跳过奖励；旧12关UI与覆盖链、完整schema收紧、HUD/4K/触屏、数值经济/音频/真人试玩均继续按总计划推进。建议下一批优先保存待处理奖励与路线，再做HUD；不是完整Phase 0验收。详见《存档基础验收-20261027.md》。\n`;
+for(const name of docs)fs.appendFileSync(path.join(out,name),entry);
+const details=`# 存档基础修复 · 2026-10-27\n\n${entry}\n\n文件：src/rogue/save-v4.js为唯一存档owner，src/boot.js为唯一启动入口；原地删除两处旧存档覆盖段，未清完其它旧玩法覆盖层。所有4模块完整构建；不再支持不可运行的core-only调试产物。\n\n迁移规则：武器各轨按历史逐级成本总和退50%；旧通用装甲前2级映射装甲研究、金币前2级映射废料研究，其余投入全退；库存按旧道具售价折币；有效关卡强化每条10核心、封顶200。原文保留。失败时不应用退款并显示保护/恢复状态。\n\n两项新失败的证据：verify-upgrades-v091直接断言永久五轨9级，与新目标冲突；verify-secondary-round10在begin前注入永久9级属性，首次persist按v4归零，仅把同一旧夹具移到begin后注入，其全部41断言通过。该诊断不修改原测试、不算正式通过。新verify-run-equipment-v4使用实际远征/局内3级改装，24种副武器各进行15秒受控射击，验证实际伤害、装填、对象上限与刷新恢复；观察无敌仅隔离受伤，不能证明自然难度通关。\n\n全量原始stdout/stderr及脚本/产物哈希：review/save-v4-verify.json。任一未解决失败仍使npm verify返回1；本轮没有删除历史检查。存档测试使用VM真实游戏脚本和localStorage故障注入；不等于真实浏览器配额/隐私模式覆盖。浏览器测试用独立8811端口合成档按钮，未操作日常站点数据，标签和服务已关闭。\n\n构建字节：${manifest.bytes}。内容SHA256：${manifest.contentSha256}；最终SHA256：${manifest.artifactSha256}。\n`;
+fs.writeFileSync(path.join(out,'存档基础验收-20261027.md'),details);
+const matrix=path.join(out,'肉鸽目标验收.md');let text=fs.readFileSync(matrix,'utf8');text=text.replace('## 以下为旧目标历史','存档首批更新：已单入口/单owner、迁移/备份/候选交易、19组专项；奖励与路线待选阶段恢复尚未完成。研究各2级；挑战标准首胜解锁。详见[存档基础验收-20261027.md](存档基础验收-20261027.md)。\n\n## 以下为旧目标历史');fs.writeFileSync(matrix,text);
+const evidence={date:'2026-10-27',artifactSha256:manifest.artifactSha256,storageGroups:19,secondaryVariants:24,engineeringChecks:10,phase1Groups:6,legacy:{passed:report.passed,total:report.total,newFailures:report.newFailures,removed:report.removedChecks},browser:{origin:'http://127.0.0.1:8811',syntheticOnly:true,migration:{before:40,after:60,reload:60},pureV4:{coins:321,cores:12},badSaveProtected:true,latestSetupResearchCap:2,latestChallengeDisabled:true,seed:27101,startReloadContinue:true,warnings:[],errors:[],screenshots:['save-v4-migration.png','save-v4-recovery.png','save-v4-setup.png'],migrationAndRecoveryCapturedBeforeMetaChanges:true},incomplete:['pending reward/route/shop resume and transactions','remaining legacy overlays/UI','full schema','HUD/mobile/4K','balance/economy/audio/human playtest']};
+fs.writeFileSync(path.join(out,'save-v4-evidence.json'),JSON.stringify(evidence,null,2)+'\n');
+const mirror='C:/Users/MR/Documents/Codex/2026-10-14/new-chat-4/outputs';
+const files=['横版射击Demo.html','横版射击Demo.html.build.json','存档基础验收-20261027.md','save-v4-evidence.json','save-v4-migration.png','save-v4-recovery.png','save-v4-setup.png','肉鸽目标验收.md',...docs];
+const matches=[];for(const name of files){const from=path.join(out,name),to=path.join(mirror,name);fs.copyFileSync(from,to);const hash=sha256(fs.readFileSync(from));if(hash!==sha256(fs.readFileSync(to)))throw Error('Mirror mismatch '+name);matches.push({name,sha256:hash});}
+fs.writeFileSync(path.join(root,'review/save-v4-mirror.json'),JSON.stringify(matches,null,2)+'\n');
+console.log('Recorded and hash-matched '+matches.length+' files');

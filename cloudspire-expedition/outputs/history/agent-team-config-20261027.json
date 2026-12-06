@@ -1,0 +1,16 @@
+{
+  "globalInstructions": "C:/Users/MR/.codex/AGENTS.md",
+  "astraRole": "C:/Users/MR/.codex/agents/default.toml",
+  "brokerConfig": "C:/Users/MR/AppData/Roaming/MixAgents/broker.json",
+  "route": "deepseek_worker",
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "maxAccess": "workspace-write",
+  "workspaceRootsUnchanged": true,
+  "originalResourceRouteUnchanged": true,
+  "astraModelUnchanged": true,
+  "configurationParsePassed": true,
+  "currentMcpConnectionStillUsesOldRoutes": true,
+  "liveNewRouteVerified": false,
+  "providerCallMade": false
+}

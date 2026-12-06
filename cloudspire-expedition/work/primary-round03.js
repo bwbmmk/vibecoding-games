@@ -1,0 +1,10 @@
+/* Primary-specific handling. Captures shot-local data; no extra rounds are created. */
+let primaryBurstClock={at:-10,index:0};
+function primaryImpactDamage(b){if(b.rogueWeaponId==='shotgun')return b.dmg*(b.primaryDistance<=55?1.25:Math.max(.5,1.25-(b.primaryDistance-55)/100));if(b.rogueWeaponId==='rail')return b.dmg*Math.max(.55,Math.pow(.82,b.hitSet?.size||0));return b.dmg;}
+const primaryFireBase=fireBullet;fireBullet=function(...args){const id=weaponDef().id,startingBurst=args[1]===true||burstLeft<=0,before=new Set(bullets),ok=primaryFireBase(...args);if(ok===false)return false;const fresh=bullets.filter(b=>!before.has(b));const group=new Set();if(id==='burst'){primaryBurstClock.index=startingBurst?0:(primaryBurstClock.index+1)%3;primaryBurstClock.at=tick;}for(const b of fresh){b.primaryDistance=0;b.primaryImpactGroup=group;if(id==='minelayer')b.rogueDormant=true;if(id==='burst'){const a=attackWorldAngle(args[0]??0);variantSetVelocity(b,a+[.07,-.035,0][primaryBurstClock.index]);}}return ok;};
+const primaryStepBase=rogueProjectileStep;rogueProjectileStep=function(dt){primaryStepBase(dt);if(!Number.isFinite(dt)||dt<=0)return;for(const b of bullets)if(b.primaryDistance!==undefined&&!b.rogueDormant&&b.life>0)b.primaryDistance+=Math.hypot(b.vx,b.vy)*dt;};
+const primaryHitBase=rogueOnProjectileHit;rogueOnProjectileHit=function(b,e){primaryHitBase(b,e);if(b.rogueWeaponId==='shotgun'&&b.primaryDistance<=55&&!b.primaryImpactGroup?.has(e)){b.primaryImpactGroup?.add(e);if(e!==boss)e.stun=Math.max(e.stun||0,.12);rogueAttackFXAdd(e.x+e.w/2,e.y+e.h/2,'#ffe4a9',12,.18);}if(b.rogueWeaponId==='rail')rogueAttackFXAdd(e.x+e.w/2,e.y+e.h/2,'#bdeaff',8,.15);};
+const primaryBeginBase=begin;begin=function(...args){primaryBurstClock={at:-10,index:0};return primaryBeginBase(...args);};
+WEAPONS.find(w=>w.id==='shotgun').desc='五弹片近55范围伤害125%，随后随飞行距离递减至50%；每枪对每目标仅一次短压制。';
+WEAPONS.find(w=>w.id==='rail').desc='贯穿不同目标后伤害逐次保留82%，最低55%；节点和货箱计入贯穿次数。';
+WEAPONS.find(w=>w.id==='burst').desc='三连依次小角度偏上/偏下/归零，逐发收束；每发跟随当前鼠标方向并消耗一发弹匣。';

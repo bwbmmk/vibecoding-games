@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "timestamp": "2026-11-23T00:00:00.000Z",
+  "timestampMeaning": "release input; fixed by config, --timestamp or SOURCE_DATE_EPOCH",
+  "hashMeaning": "contentSha256 excludes build comment; artifactSha256 hashes final UTF-8 file",
+  "contentSha256": "fdce9f849811033a6627e8e18bae2e7e7099dfc1ad19fff97f099a522a441d10",
+  "artifactSha256": "4f51719c2b47cfaf5f11d4f5d1031d91f58565db0cb87d65c1925e19aae9f60a",
+  "bytes": 11487242,
+  "modules": [
+    "src/runtime.js",
+    "src/combat-context.js",
+    "src/presentation/audio.js",
+    "src/presentation/scene.js",
+    "src/presentation/combat-polish.js",
+    "src/presentation/handling.js",
+    "src/presentation/sky-rooms.js",
+    "src/game.js",
+    "src/rogue2.js",
+    "src/rogue/boons.js",
+    "src/rogue/modifiers.js",
+    "src/rogue/run.js",
+    "src/rogue/campaign-market.js",
+    "src/rogue/rewards.js",
+    "src/rogue/shop.js",
+    "src/rogue/inventory.js",
+    "src/ui/run-screens.js",
+    "src/ui/hub.js",
+    "src/rogue/save-v4.js",
+    "src/boot.js"
+  ],
+  "sources": [
+    {
+      "path": "build.config.json",
+      "bytes": 1951,
+      "sha256": "02ebd967b68839f0c2e10658859919e430a3b57fe51d7f6e4b273a5c18ee2528"
+    },
+    {
+      "path": "src/index.template.html",
+      "bytes": 16149,
+      "sha256": "56f5070c819270859287978a13b3ab16d70f752892431559b71f1adf8884b063"
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 38304,
+      "sha256": "2c13f08f501213d4d388ce7fabdcb397661b6a267f69c6e8baeaf8211bd43e5f"
+    },
+    {
+      "path": "src/ui/combat-layout.css",
+      "bytes": 9579,
+      "sha256": "f4f08d17f667f0b4eca779840718fe4e1f0c154fc28989aaf247875b9a6681ff"
+    },
+    {
+      "path": "src/ui/run-screens.css",
+      "bytes": 6272,
+      "sha256": "a069fedfd5a19fc8a033c650dddc8de45e5fe6dceaef6e5ee21a80b6b2caf90d"
+    },
+    {
+      "path": "src/ui/runtime.css",
+      "bytes": 1220,
+      "sha256": "b25306f39e494d49d7e58b3b81541f3f917f0eb9f2811be06ee4d4054b5a300a"
+    },
+    {
+      "path": "src/ui/hub.css",
+      "bytes": 4078,
+      "sha256": "32a8621ac5e1f6787adcd6342bf949755743d4de7cfeaf7a6829348666c82ab0"
+    },
+    {
+      "path": "src/ui/beautify.css",
+      "bytes": 39070,
+      "sha256": "b3f3225d781b9b358efb83e182bfa043f80e1b9245afe8044497dc09891344a3"
+    },
+    {
+      "path": "src/ui/expedition.css",
+      "bytes": 2566,
+      "sha256": "14ca1e3def5ebcbe7dcf3172e5e49150c11d16a457c163a9022462c5c8114a76"
+    },
+    {
+      "path": "src/ui/flight-journal.css",
+      "bytes": 16389,
+      "sha256": "c6fd13e9d0b3ce6581812d15427aff55c3091d53000cf8772d89912760fc2067"
+    },
+    {
+      "path": "src/assets/cloudport.webp",
+      "bytes": 155974,
+      "sha256": "ed2683d4e0d4c4d64ca2cb495927d5b18049b947d97814fbaf89152119f9bf46"
+    },
+    {
+      "path": "src/assets/sky-districts.webp",
+      "bytes": 475112,
+      "sha256": "647b830d1813805f8f6a9f16665a10a5b232e9cd485abf751745d7358b5df382"
+    },
+    {
+      "path": "src/assets/expedition-cover.webp",
+      "bytes": 531712,
+      "sha256": "9991ac60f78a78f06d0910a52204527f3ab2a6d0ab6a4a2661c03343bba3fcd2"
+    },
+    {
+      "path": "src/assets/flight-kit.webp",
+      "bytes": 175444,
+      "sha256": "8a4e01d226f42c874e84672ad69a4f36ce1b8d91893e69459d89b2af7acd8350"
+    },
+    {
+      "path": "src/assets/chapter-plates.webp",
+      "bytes": 539126,
+      "sha256": "f43204592c48a38a622a928d389c8d75c8567bdd21994bc102278677692807d8"
+    },
+    {
+      "path": "src/assets/talent-plates.webp",
+      "bytes": 72834,
+      "sha256": "183e9a33ae88f81d74837d8e18bae67f3388aaa5b0499390686e812db773ad5e"
+    },
+    {
+      "path": "src/assets/panoramas/0.webp",
+      "bytes": 657618,
+      "sha256": "fded2d34f4e22ff8f3f773e590ce101914194160e01179dd4ce81b9f088e6816"
+    },
+    {
+      "path": "src/assets/panoramas/1.webp",
+      "bytes": 670664,
+      "sha256": "629e6b9359d408c3ce0f21093ccbb6ea38ca70873bfebc40d01b8c7326657658"
+    },
+    {
+      "path": "src/assets/panoramas/2.webp",
+      "bytes": 649050,
+      "sha256": "c21314a834627d9b36baeef4bda10b5c801b2c622d15479780a40fb4c5e5f8f2"
+    },
+    {
+      "path": "src/assets/panoramas/3.webp",
+      "bytes": 658348,
+      "sha256": "f6914982cd007502459bc0f7fd9b91e2dd12432a719a0568734b8d5bf8e49be7"
+    },
+    {
+      "path": "src/assets/panoramas/4.webp",
+      "bytes": 660336,
+      "sha256": "85d2da5f991ce86e391ccd1174fd3ecde9636ecce84e6d7337c5d8d54c1ee269"
+    },
+    {
+      "path": "src/assets/panoramas/5.webp",
+      "bytes": 584426,
+      "sha256": "946b42a4747b4f201f859b743b879e20d0815a110cbb4cc215b44d0059b5bd59"
+    },
+    {
+      "path": "src/assets/panoramas/6.webp",
+      "bytes": 499402,
+      "sha256": "4812d68ab2abfca6a9a6dbfc8fe5d1c3459420b1c18ce4fad8f1a72e4fac6fc0"
+    },
+    {
+      "path": "src/assets/panoramas/7.webp",
+      "bytes": 604582,
+      "sha256": "22adec3e8e0a0626e09821cd443cac7fbc6021e0cc240323e992bb9d48c6670e"
+    },
+    {
+      "path": "src/assets/panoramas/8.webp",
+      "bytes": 638122,
+      "sha256": "adc15779a515c2099758ea28b982c8f4ef1ce3488f3716299add1614d6da737f"
+    },
+    {
+      "path": "src/assets/panoramas/interior.webp",
+      "bytes": 470464,
+      "sha256": "f68678a8f38ecf9b308ad8ea567d96a155ce32311a38d9b527e877c94ad38a99"
+    },
+    {
+      "path": "src/runtime.js",
+      "bytes": 8261,
+      "sha256": "403efa5639307155e39f50eedb587aad55d2094eb16f57285ee148c4049cee0d"
+    },
+    {
+      "path": "src/combat-context.js",
+      "bytes": 3730,
+      "sha256": "a3aace71caa095475528333d0d43ba862bf20c45ab8033d26e667fd887f90014"
+    },
+    {
+      "path": "src/presentation/audio.js",
+      "bytes": 14039,
+      "sha256": "514574c534cfb33047b95f2adbef0d53fe9afee660f60108bc98db8854b2889a"
+    },
+    {
+      "path": "src/presentation/scene.js",
+      "bytes": 17970,
+      "sha256": "ac7ef2d42992ddc02cc8b7b66ad0789d7355661b5b83d524e5a1a82afae86c62"
+    },
+    {
+      "path": "src/presentation/combat-polish.js",
+      "bytes": 6808,
+      "sha256": "0be34d6113683d93f8d8dfbb2a4f7294f9799b30dcc80f84608f23bfdd4ba06a"
+    },
+    {
+      "path": "src/presentation/handling.js",
+      "bytes": 4805,
+      "sha256": "a97a318b21ed1baffaba537ce168878f9bb17a79d07364902ff5a3a6e34165b5"
+    },
+    {
+      "path": "src/presentation/sky-rooms.js",
+      "bytes": 26936,
+      "sha256": "a25d874f0e536610d95f2e38a5473c6a4be94cd4fffadecc38d215376823272a"
+    },
+    {
+      "path": "src/game.js",
+      "bytes": 393293,
+      "sha256": "d81b76ebf418587a3f951aa0a0ccdca5988595ad05824e448dd7e6cd1231d5e0"
+    },
+    {
+      "path": "src/rogue2.js",
+      "bytes": 49802,
+      "sha256": "c64b1e994e4866b4fe7ff9bb6fb92c6599ab4dae3eb0a275ac460fc138dc3602"
+    },
+    {
+      "path": "src/rogue/boons.js",
+      "bytes": 13311,
+      "sha256": "6fab201e1791246a2a9653bde12c70e97ee74f32a648b93e722acd6fdd2764d1"
+    },
+    {
+      "path": "src/rogue/modifiers.js",
+      "bytes": 5925,
+      "sha256": "53e280ed46719a4d09f86bdc0ae5117832160db6fb246072cdb3c5306c7c2aa0"
+    },
+    {
+      "path": "src/rogue/run.js",
+      "bytes": 10835,
+      "sha256": "20eb36e303ae9f2c501b775f585798f5c9b69e9bcc950483f3a5af78b9597684"
+    },
+    {
+      "path": "src/rogue/campaign-market.js",
+      "bytes": 10408,
+      "sha256": "bf4ee3d9d6aa4969be605646eab456b3a31e112f9509e1729f3a85a87dbf9fd6"
+    },
+    {
+      "path": "src/rogue/rewards.js",
+      "bytes": 7341,
+      "sha256": "beb728832e6c6162e347cbd90960033dc3dc6639ff9a35508fbd5c6eb7149144"
+    },
+    {
+      "path": "src/rogue/shop.js",
+      "bytes": 12762,
+      "sha256": "44b04680478710e9c8c636d722355eb833ac021c4773b1bce1893f497355049b"
+    },
+    {
+      "path": "src/rogue/inventory.js",
+      "bytes": 4069,
+      "sha256": "37f4d5d3d85581751fa3bdcddf69e2a26e156e6b31fe91d7551d65c6cd5702e1"
+    },
+    {
+      "path": "src/ui/run-screens.js",
+      "bytes": 6394,
+      "sha256": "04df59c6121432d6c6be8862b95879a2c12800a11127f9b5d8c0c727c991c360"
+    },
+    {
+      "path": "src/ui/hub.js",
+      "bytes": 4973,
+      "sha256": "1be06aebd4edc5b80d0806dd61a5f8c2850154d10d27b8434ff5f5477e7bf339"
+    },
+    {
+      "path": "src/rogue/save-v4.js",
+      "bytes": 25412,
+      "sha256": "a053fd0e29c1f7f6c75f8713df229a278326dc6c6f0dc4ef1d68c2ff5d04ac24"
+    },
+    {
+      "path": "src/boot.js",
+      "bytes": 1331,
+      "sha256": "050fdec6b0ff5cf616775b076af398fe4c7c9c5c842fa957cdcda3f6eb1a96fe"
+    }
+  ]
+}

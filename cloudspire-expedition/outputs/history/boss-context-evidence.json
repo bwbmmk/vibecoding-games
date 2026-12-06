@@ -1,0 +1,868 @@
+{
+  "artifactSha256": "73b46a91445855976510172f26bcbf7beb99e3c48d6afb03ac73006caf9647c4",
+  "method": "Synthetic isolated context encounters; invulnerable target; actual update and boss draw. Not natural combat completion or balance validation.",
+  "groups": 10,
+  "matrix": [
+    {
+      "identity": "loader",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "slam"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 6,
+      "summons": 0,
+      "pressure": "loader-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "loader",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "slam"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 6,
+      "summons": 0,
+      "pressure": "loader-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "loader",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "slam"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 6,
+      "summons": 0,
+      "pressure": "loader-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "furnace_king",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "flame"
+      ],
+      "objects": [],
+      "maxShots": 2,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "furnace-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "furnace_king",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "flame"
+      ],
+      "objects": [],
+      "maxShots": 2,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "furnace-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "furnace_king",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "flame"
+      ],
+      "objects": [],
+      "maxShots": 2,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "furnace-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "dish_array",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "line"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "dish-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "dish_array",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "line"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "dish-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "dish_array",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "line"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "dish-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "stacker",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [
+        "crate"
+      ],
+      "maxShots": 5,
+      "maxObjects": 1,
+      "movement": 0,
+      "secondary": 4,
+      "summons": 0,
+      "pressure": "crate-nails",
+      "skill": 1.8
+    },
+    {
+      "identity": "stacker",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [
+        "crate"
+      ],
+      "maxShots": 5,
+      "maxObjects": 1,
+      "movement": 0,
+      "secondary": 4,
+      "summons": 0,
+      "pressure": "crate-nails",
+      "skill": 1.8
+    },
+    {
+      "identity": "stacker",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [
+        "crate"
+      ],
+      "maxShots": 5,
+      "maxObjects": 1,
+      "movement": 0,
+      "secondary": 4,
+      "summons": 0,
+      "pressure": "crate-nails",
+      "skill": 1.8
+    },
+    {
+      "identity": "drill",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "drill-shard"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 325.1891757116156,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "drill-debris",
+      "skill": 1.8
+    },
+    {
+      "identity": "drill",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "drill-shard"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 320.30142054009065,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "drill-debris",
+      "skill": 1.8
+    },
+    {
+      "identity": "drill",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "drill-shard"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 320.30142054009065,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "drill-debris",
+      "skill": 1.8
+    },
+    {
+      "identity": "rail_engine",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [],
+      "maxShots": 1,
+      "maxObjects": 0,
+      "movement": 333,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "rail-signal",
+      "skill": 1.8
+    },
+    {
+      "identity": "rail_engine",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [],
+      "maxShots": 1,
+      "maxObjects": 0,
+      "movement": 328,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "rail-signal",
+      "skill": 1.8
+    },
+    {
+      "identity": "rail_engine",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [],
+      "maxShots": 1,
+      "maxObjects": 0,
+      "movement": 328,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "rail-signal",
+      "skill": 1.8
+    },
+    {
+      "identity": "electrode",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "node-line"
+      ],
+      "objects": [
+        "node"
+      ],
+      "maxShots": 0,
+      "maxObjects": 2,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "node-relay",
+      "skill": 1.8
+    },
+    {
+      "identity": "electrode",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "node-line"
+      ],
+      "objects": [
+        "node"
+      ],
+      "maxShots": 0,
+      "maxObjects": 2,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "node-relay",
+      "skill": 1.8
+    },
+    {
+      "identity": "electrode",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "node-line"
+      ],
+      "objects": [
+        "node"
+      ],
+      "maxShots": 0,
+      "maxObjects": 2,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "node-relay",
+      "skill": 1.8
+    },
+    {
+      "identity": "carrier",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [],
+      "maxShots": 5,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 3,
+      "pressure": "carrier-broadside",
+      "skill": 1.8
+    },
+    {
+      "identity": "carrier",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [],
+      "maxShots": 5,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 3,
+      "pressure": "carrier-broadside",
+      "skill": 1.8
+    },
+    {
+      "identity": "carrier",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [],
+      "maxShots": 5,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 3,
+      "pressure": "carrier-broadside",
+      "skill": 1.8
+    },
+    {
+      "identity": "gravity_core",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "well"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "polarity",
+      "skill": 1.8
+    },
+    {
+      "identity": "gravity_core",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "well"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "polarity",
+      "skill": 1.8
+    },
+    {
+      "identity": "gravity_core",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "well"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "polarity",
+      "skill": 1.8
+    },
+    {
+      "identity": "prism",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [
+        "decoy"
+      ],
+      "maxShots": 7,
+      "maxObjects": 2,
+      "movement": 0,
+      "secondary": 6,
+      "summons": 0,
+      "pressure": "prism-echo",
+      "skill": 1.8
+    },
+    {
+      "identity": "prism",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [
+        "decoy"
+      ],
+      "maxShots": 7,
+      "maxObjects": 2,
+      "movement": 0,
+      "secondary": 6,
+      "summons": 0,
+      "pressure": "prism-echo",
+      "skill": 1.8
+    },
+    {
+      "identity": "prism",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [],
+      "objects": [
+        "decoy"
+      ],
+      "maxShots": 7,
+      "maxObjects": 2,
+      "movement": 0,
+      "secondary": 6,
+      "summons": 0,
+      "pressure": "prism-echo",
+      "skill": 1.8
+    },
+    {
+      "identity": "orbital",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "orbital"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "orbital-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "orbital",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "orbital"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "orbital-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "orbital",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 5,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "orbital"
+      ],
+      "objects": [],
+      "maxShots": 0,
+      "maxObjects": 0,
+      "movement": 0,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "orbital-return",
+      "skill": 1.8
+    },
+    {
+      "identity": "terminal",
+      "terrain": 0,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "slam",
+        "orbital"
+      ],
+      "objects": [],
+      "maxShots": 3,
+      "maxObjects": 0,
+      "movement": 333,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "terminal-combo",
+      "skill": 1.8
+    },
+    {
+      "identity": "terminal",
+      "terrain": 4,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "slam",
+        "orbital"
+      ],
+      "objects": [],
+      "maxShots": 3,
+      "maxObjects": 0,
+      "movement": 328,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "terminal-combo",
+      "skill": 1.8
+    },
+    {
+      "identity": "terminal",
+      "terrain": 8,
+      "hp": 160,
+      "commits": 6,
+      "stages": [
+        1,
+        3
+      ],
+      "warnings": [
+        1.3
+      ],
+      "hazards": [
+        "slam",
+        "orbital"
+      ],
+      "objects": [],
+      "maxShots": 3,
+      "maxObjects": 0,
+      "movement": 328,
+      "secondary": 5,
+      "summons": 0,
+      "pressure": "terminal-combo",
+      "skill": 1.8
+    }
+  ]
+}

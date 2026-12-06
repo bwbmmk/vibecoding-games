@@ -1,0 +1,11 @@
+/* Equipment-ready lobby. Read-only presentation of existing save and selection. */
+function lobbyRouteMarkup(){return LEVELS.map((l,i)=>'<li class="'+(i<save.unlocked?'unlocked ':'')+(i===selectedLevel?'current':'')+'" '+(i===selectedLevel?'aria-current="step"':'')+' title="第'+(i+1)+'关 '+l.name+' · '+(i<save.unlocked?'已解锁':'未解锁')+'"><span>'+String(i+1).padStart(2,'0')+'</span><i></i></li>').join('');}
+function lobbyEquipmentMarkup(){const ch=charDef();return '<article><small>战甲 / ARMOR</small>'+characterPreviewSVG(ch.id,save.weapon)+'<strong>'+ch.name+'</strong><span>'+combatHudKey('skill','F')+' · '+skillName()+'</span></article>'+['primary','secondary','melee'].map(slot=>{const w=slotWeapon(slot);return '<article><small>'+SLOT_NAMES[slot]+'</small>'+weaponPreviewSVG(w.id)+'<strong>'+w.name+'</strong><span>'+(slot==='melee'?combatHudKey('melee','E')+' 近战':slot==='primary'?'主力火力':combatHudKey('swap','Q')+' 切换')+'</span></article>';}).join('');}
+function refreshLobbyConsole(){if(typeof document.createElement!=='function')return;const lobby=document.getElementById('lobby');if(!lobby)return;
+ let route=document.getElementById('lobby-route');if(!route){route=document.createElement('section');route.id='lobby-route';route.setAttribute('aria-label','远征进度');const top=lobby.querySelector('.lobby-top');top.after(route);}
+ route.innerHTML='<div class="route-caption"><b>远征航线</b><span>已解锁 '+save.unlocked+' / '+LEVELS.length+' · 当前 '+String(selectedLevel+1).padStart(2,'0')+'</span></div><ol>'+lobbyRouteMarkup()+'</ol>';
+ let rack=document.getElementById('lobby-equipment');if(!rack){rack=document.createElement('section');rack.id='lobby-equipment';rack.setAttribute('aria-label','出击装备');lobby.querySelector('.hub-grid').after(rack);}
+ rack.innerHTML='<div class="rack-heading"><b>出击装备</b><span>一主武器 · 一副武器 · 一近战</span></div><div class="rack-slots">'+lobbyEquipmentMarkup()+'</div>';
+ const nav=lobby.querySelector('.entry-grid');nav.setAttribute('aria-label','整备功能');for(const [i,button] of [...nav.querySelectorAll('.entry')].entries())button.dataset.consoleIndex=String(i+1).padStart(2,'0');
+}
+const lobbyConsoleBase=refreshLobby;refreshLobby=function(...args){const result=lobbyConsoleBase(...args);refreshLobbyConsole();return result;};

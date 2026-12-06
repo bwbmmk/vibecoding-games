@@ -1,0 +1,68 @@
+[
+  {
+    "id": "prologue",
+    "file": "prologue.jpg",
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in imagegen, original generation for this game",
+    "generationFile": "exec-1b036787-5524-4fee-b088-27c3bbd1fb45.png",
+    "sha256": "e396a6142141a5f97653fe2cc7389dcd6d1b99ab989e0465813bb72d62be1930",
+    "bytes": 409319,
+    "grade": "tools/grade-plates.py — 统一黑白场、对比曲线、分离色调、暗角与颗粒"
+  },
+  {
+    "id": "district",
+    "file": "district.jpg",
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in imagegen, original generation for this game",
+    "generationFile": "exec-13a7383d-7781-4c1b-9019-a4ac06cff979.png",
+    "sha256": "f1deb0ded6fae8a9595ce0158389656a44cfa4fd6bdd5deefe6101f75015aca8",
+    "bytes": 424173,
+    "grade": "tools/grade-plates.py — 统一黑白场、对比曲线、分离色调、暗角与颗粒"
+  },
+  {
+    "id": "covenant",
+    "file": "covenant.jpg",
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in imagegen, original generation for this game",
+    "generationFile": "exec-d7e6396a-f953-4d1f-bb66-ccd7ea4e278a.png",
+    "sha256": "1f6f2c20971600467fb07ff85eacb98edf406158cfcc67da381bf7c51926982a",
+    "bytes": 450379,
+    "grade": "tools/grade-plates.py — 统一黑白场、对比曲线、分离色调、暗角与颗粒"
+  },
+  {
+    "id": "fate",
+    "file": "fate.jpg",
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in imagegen, original generation for this game",
+    "generationFile": "exec-6207094b-611b-46ca-bdbb-12eaf1eb0f90.png",
+    "sha256": "fb13e34ada2fbbef33ca408f95ceb5148c86b6455e9830beea565e4a186fc113",
+    "bytes": 454996,
+    "grade": "tools/grade-plates.py — 统一黑白场、对比曲线、分离色调、暗角与颗粒"
+  },
+  {
+    "id": "dawn",
+    "file": "dawn.jpg",
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in imagegen, original generation for this game",
+    "generationFile": "exec-a9560411-81e0-4773-917c-b97426ee0e7b.png",
+    "sha256": "ad4e85ab3cc64dea816cc9273a1032769adc28056892bd065b8e6276120fefd2",
+    "bytes": 394092,
+    "grade": "tools/grade-plates.py — 统一黑白场、对比曲线、分离色调、暗角与颗粒"
+  },
+  {
+    "id": "finale",
+    "file": "finale.jpg",
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in imagegen, original generation for this game",
+    "generationFile": "exec-577e7e06-d2b1-480c-a95c-43bc560a4dec.png",
+    "sha256": "29266ac64865e5fe2ea15f9adcfba0b1eb0b95a7a88bd2a72af0d25e95a66767",
+    "bytes": 434235,
+    "grade": "tools/grade-plates.py — 统一黑白场、对比曲线、分离色调、暗角与颗粒"
+  }
+]

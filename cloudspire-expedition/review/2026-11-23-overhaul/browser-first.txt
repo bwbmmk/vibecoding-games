@@ -1,0 +1,50 @@
+Start {
+  state: 'playing',
+  x: 70,
+  y: 208,
+  hp: 5,
+  ground: true,
+  kills: 0,
+  charge: 0,
+  elapsed: 1.100000000000001,
+  frames: 66,
+  cache: { kind: 'energy', x: 211, y: 175, w: 16, h: 15, taken: false }
+}
+Engaged patrol {
+  state: 'playing',
+  x: 311.8634991085075,
+  y: 208,
+  hp: 4,
+  ground: true,
+  kills: 1,
+  charge: 47,
+  elapsed: 4.799999999999988,
+  frames: 288,
+  cache: { kind: 'energy', x: 211, y: 175, w: 16, h: 15, taken: true }
+}
+Engaged patrol {
+  state: 'playing',
+  x: 1031.8609142566481,
+  y: 208,
+  hp: 4,
+  ground: true,
+  kills: 2,
+  charge: 59,
+  elapsed: 12.183333333333518,
+  frames: 731,
+  cache: { kind: 'energy', x: 211, y: 175, w: 16, h: 15, taken: true }
+}
+Engaged patrol {
+  state: 'playing',
+  x: 1511.1911719912935,
+  y: 208,
+  hp: 4,
+  ground: true,
+  kills: 3,
+  charge: 71,
+  elapsed: 17.400000000000293,
+  frames: 1044,
+  cache: { kind: 'energy', x: 211, y: 175, w: 16, h: 15, taken: true }
+}
+Natural mission clear, talent choice, reload { state: 'mission', stage: 1, boons: [ 'power' ], coins: 33 }
+{"errors":[]}

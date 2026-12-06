@@ -1,0 +1,5 @@
+{
+  "url": "http://127.0.0.1:8810/",
+  "scope": "Fresh IAB origin, real launch/setup seed27001/start/pause/settings/close/resume controls; no injected QA or hidden state writes; not full run or layout-matrix acceptance",
+  "logs": []
+}

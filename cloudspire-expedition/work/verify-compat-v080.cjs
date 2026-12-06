@@ -1,0 +1,5 @@
+// Historical tests remain unchanged. Adapt only assertions intentionally changed by the new specification.
+const fs=require('fs'),path=require('path'),Module=require('module');
+function run(file,adapt){let code=adapt(fs.readFileSync(path.join(__dirname,file),'utf8'));const m=new Module(__filename,module);m.filename=__filename;m.paths=module.paths;m._compile(code,__filename);}
+if(process.argv[2]!=='modifier')run('verify-v050.cjs',s=>s.replace("g.run('WEAPONS.length'),4","g.run('WEAPONS.length'),10").replace("['rifle','shotgun','rail','burst']);","['rifle','shotgun','rail','burst','pistol','revolver','micro','knife','baton','saber']);").replace("loadout.includes('当前武器')","loadout.includes('主武器')&&loadout.includes('副武器')&&loadout.includes('近战武器')").replace("['rifle','rail']);","['rifle','pistol','knife','rail']);").replace('装备数据完整：4 把武器','装备数据完整：10 把武器').replace('商店三分类','商店分类'));
+if(process.argv[2]==='modifier')run('verify-v070.cjs',s=>s.replaceAll("g.run('save.weapons.length'),4","g.run('save.weapons.length'),10"));

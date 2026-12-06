@@ -1,0 +1,162 @@
+{
+  "ok": true,
+  "assertions": 47,
+  "checks": [
+    "所有幕的绘景实际加载，无回退",
+    "离线标题字体实际加载",
+    "ash 浏览器实际解码",
+    "ash 非空且解码样本未削顶",
+    "village 浏览器实际解码",
+    "village 非空且解码样本未削顶",
+    "domains 浏览器实际解码",
+    "domains 非空且解码样本未削顶",
+    "memory 浏览器实际解码",
+    "memory 非空且解码样本未削顶",
+    "pursuit 浏览器实际解码",
+    "pursuit 非空且解码样本未削顶",
+    "king1 浏览器实际解码",
+    "king1 非空且解码样本未削顶",
+    "king2 浏览器实际解码",
+    "king2 非空且解码样本未削顶",
+    "king3 浏览器实际解码",
+    "king3 非空且解码样本未削顶",
+    "embers 浏览器实际解码",
+    "embers 非空且解码样本未削顶",
+    "sfx-stone 浏览器实际解码",
+    "sfx-stone 非空且解码样本未削顶",
+    "sfx-metal 浏览器实际解码",
+    "sfx-metal 非空且解码样本未削顶",
+    "sfx-glass 浏览器实际解码",
+    "sfx-glass 非空且解码样本未削顶",
+    "sfx-cloth 浏览器实际解码",
+    "sfx-cloth 非空且解码样本未削顶",
+    "ambience-wind 浏览器实际解码",
+    "ambience-wind 非空且解码样本未削顶",
+    "ambience-sea 浏览器实际解码",
+    "ambience-sea 非空且解码样本未削顶",
+    "实际原速管弦音源启动",
+    "海域实际切换音乐与海浪",
+    "终战第1阶段实切换，最多双音源",
+    "终战第2阶段实切换，最多双音源",
+    "终战第3阶段实切换，最多双音源",
+    "暂停同时停止音乐和环境声",
+    "继续恢复实际音源",
+    "两条音量总线独立",
+    "真实播放路径可回退合成配乐",
+    "音乐归零时备用配乐干湿声均无泄漏",
+    "静音停止源与调度",
+    "帮助进入素材署名页",
+    "离线署名与字体全文可见",
+    "署名页可返回",
+    "真实媒体与弹窗无页面异常"
+  ],
+  "decoded": [
+    {
+      "id": "ash",
+      "seconds": 90,
+      "channels": 2,
+      "peak": 0.5789400339126587
+    },
+    {
+      "id": "village",
+      "seconds": 88,
+      "channels": 2,
+      "peak": 0.5472264885902405
+    },
+    {
+      "id": "domains",
+      "seconds": 90,
+      "channels": 2,
+      "peak": 0.5138103365898132
+    },
+    {
+      "id": "memory",
+      "seconds": 84,
+      "channels": 2,
+      "peak": 0.46352747082710266
+    },
+    {
+      "id": "pursuit",
+      "seconds": 82,
+      "channels": 2,
+      "peak": 0.66977459192276
+    },
+    {
+      "id": "king1",
+      "seconds": 48,
+      "channels": 2,
+      "peak": 0.552025318145752
+    },
+    {
+      "id": "king2",
+      "seconds": 48,
+      "channels": 2,
+      "peak": 0.3742021918296814
+    },
+    {
+      "id": "king3",
+      "seconds": 48,
+      "channels": 2,
+      "peak": 0.3520032465457916
+    },
+    {
+      "id": "embers",
+      "seconds": 90,
+      "channels": 2,
+      "peak": 0.5117637515068054
+    },
+    {
+      "id": "sfx-stone",
+      "seconds": 0.9374375,
+      "channels": 2,
+      "peak": 0.8862178325653076
+    },
+    {
+      "id": "sfx-metal",
+      "seconds": 0.35634375,
+      "channels": 2,
+      "peak": 0.8825398683547974
+    },
+    {
+      "id": "sfx-glass",
+      "seconds": 0.2066875,
+      "channels": 2,
+      "peak": 0.888434648513794
+    },
+    {
+      "id": "sfx-cloth",
+      "seconds": 0.14365625,
+      "channels": 2,
+      "peak": 0.8824896812438965
+    },
+    {
+      "id": "ambience-wind",
+      "seconds": 5.5593125,
+      "channels": 2,
+      "peak": 0.19576525688171387
+    },
+    {
+      "id": "ambience-sea",
+      "seconds": 3.6,
+      "channels": 2,
+      "peak": 0.35104331374168396
+    }
+  ],
+  "renderMeasurements": [
+    {
+      "paintedBackdrop": false,
+      "logicalWidth": 1729.295352323838,
+      "logicalHeight": 810,
+      "medianMs": 0.6999999992549419,
+      "p95Ms": 203.59999999962747
+    },
+    {
+      "paintedBackdrop": true,
+      "logicalWidth": 1729.295352323838,
+      "logicalHeight": 810,
+      "medianMs": 0.6999999992549419,
+      "p95Ms": 0.8000000007450581
+    }
+  ],
+  "errors": []
+}

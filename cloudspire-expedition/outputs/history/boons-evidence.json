@@ -1,0 +1,732 @@
+{
+  "schema": 1,
+  "artifactSha256": "7052e5538d2c78c2bfe9fd8ae99a2728d9382a68b998f90d30e663919ef36d0c",
+  "groups": 19,
+  "covered": 40,
+  "scope": "Isolated real engine fixtures, not natural acquisition, balance or human playtests",
+  "effects": [
+    {
+      "id": "power",
+      "name": "增幅弹芯",
+      "school": "火力",
+      "rarity": "common",
+      "max": 3,
+      "description": "伤害 +12% / 层",
+      "mods": {
+        "power": 0.12
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "haste",
+      "name": "超频击发",
+      "school": "火力",
+      "rarity": "common",
+      "max": 3,
+      "description": "攻击间隔 -7% / 层",
+      "mods": {
+        "haste": 0.07
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "armor",
+      "name": "复合护板",
+      "school": "生存",
+      "rarity": "common",
+      "max": 3,
+      "description": "最大装甲 +1 / 层",
+      "mods": {
+        "hp": 1
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "speed",
+      "name": "轻量驱动",
+      "school": "机动",
+      "rarity": "common",
+      "max": 2,
+      "description": "移动速度 +8% / 层",
+      "mods": {
+        "speed": 0.08
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "crit",
+      "name": "弱点分析",
+      "school": "火力",
+      "rarity": "rare",
+      "max": 3,
+      "description": "暴击率 +7% / 层",
+      "mods": {
+        "crit": 0.07
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "能量回收",
+      "school": "资源",
+      "rarity": "common",
+      "max": 3,
+      "description": "击杀额外 +4 能量 / 层",
+      "mods": {
+        "energy": 4
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "parry",
+      "name": "弹幕电池",
+      "school": "近战召唤",
+      "rarity": "rare",
+      "max": 2,
+      "description": "消弹额外 +2 能量 / 层",
+      "mods": {
+        "parry": 2
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "repair",
+      "name": "整备补给",
+      "school": "生存",
+      "rarity": "common",
+      "max": 2,
+      "description": "每秒恢复 0.06 装甲 / 层",
+      "mods": {
+        "regenArmor": 0.06
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "treasure",
+      "name": "赏金协议",
+      "school": "资源",
+      "rarity": "common",
+      "max": 3,
+      "description": "废料收益 +18% / 层",
+      "mods": {
+        "gold": 0.18
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "延展刀锋",
+      "school": "近战召唤",
+      "rarity": "common",
+      "max": 2,
+      "description": "近战范围 +6、近战伤害 +5% / 层",
+      "mods": {
+        "reach": 6,
+        "meleePower": 0.05
+      },
+      "hook": null,
+      "checks": [
+        "melee-only upgrades never raise gun damage; real parry feeds energy"
+      ]
+    },
+    {
+      "id": "charge",
+      "name": "应急电容",
+      "school": "资源",
+      "rarity": "rare",
+      "max": 2,
+      "description": "每秒恢复 2 能量 / 层",
+      "mods": {
+        "regenEnergy": 2
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "lastshot",
+      "name": "最后通牒",
+      "school": "火力",
+      "rarity": "epic",
+      "max": 1,
+      "description": "弹匣最后一发伤害 +150%",
+      "mods": {},
+      "hook": "lastShot",
+      "checks": [
+        "last-round snapshot plus one multishot child consumes one round including spread weapons"
+      ]
+    },
+    {
+      "id": "critchain",
+      "name": "暴击连锁",
+      "school": "火力",
+      "rarity": "epic",
+      "max": 1,
+      "description": "暴击击杀引发小范围爆炸",
+      "mods": {},
+      "hook": "critChain",
+      "checks": [
+        "critical lethal projectile chains once; ordinary and derived kills do not",
+        "marked melee targets retain direct lethal source; a derived finishing hit never resets execution"
+      ]
+    },
+    {
+      "id": "multishot",
+      "name": "多重射击",
+      "school": "火力",
+      "rarity": "epic",
+      "max": 1,
+      "description": "每次成功发射额外1发同伤弹丸，不额外耗弹",
+      "mods": {},
+      "hook": "multishot",
+      "checks": [
+        "last-round snapshot plus one multishot child consumes one round including spread weapons",
+        "multishot keeps all48 firearms finite and owns each anchor flight/arming clock"
+      ]
+    },
+    {
+      "id": "thorns",
+      "name": "反震护盾",
+      "school": "生存",
+      "rarity": "rare",
+      "max": 1,
+      "description": "护盾/无敌挡下攻击时释放95范围、3伤害冲击波；冷却0.8秒",
+      "mods": {},
+      "hook": "thorns",
+      "checks": [
+        "shield thorns use finite cooldown and real enemy/Boss damage"
+      ]
+    },
+    {
+      "id": "lowhp",
+      "name": "背水一战",
+      "school": "生存",
+      "rarity": "epic",
+      "max": 1,
+      "description": "装甲 ≤2 时伤害 +45%",
+      "mods": {},
+      "hook": "lowhp",
+      "checks": [
+        "conditional low armor, distance, frenzy and standing precision change the matching event only"
+      ]
+    },
+    {
+      "id": "execute",
+      "name": "处决协议",
+      "school": "近战召唤",
+      "rarity": "epic",
+      "max": 1,
+      "description": "近战直接命中击杀重置近战冷却",
+      "mods": {},
+      "hook": "execute",
+      "checks": [
+        "melee execution checks real lethal swing and includes Boss, never gun or derived kills",
+        "marked melee targets retain direct lethal source; a derived finishing hit never resets execution"
+      ]
+    },
+    {
+      "id": "companion",
+      "name": "僚机无人机",
+      "school": "近战召唤",
+      "rarity": "epic",
+      "max": 1,
+      "description": "每关开始部署一架自动炮台",
+      "mods": {},
+      "hook": "companion",
+      "checks": [
+        "skill duration, summon, layered leech and once-per-run revive execute without refresh grants"
+      ]
+    },
+    {
+      "id": "lifesteal",
+      "name": "汲能弹头",
+      "school": "生存",
+      "rarity": "rare",
+      "max": 2,
+      "description": "击杀回复1装甲；冷却8秒，第二层降至4秒（战斗计时）",
+      "mods": {},
+      "hook": "lifesteal",
+      "checks": [
+        "skill duration, summon, layered leech and once-per-run revive execute without refresh grants"
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "玻璃大炮",
+      "school": "火力",
+      "rarity": "legendary",
+      "max": 1,
+      "description": "伤害 +35%，最大装甲 -2",
+      "mods": {
+        "power": 0.35,
+        "hp": -2
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "overclock",
+      "name": "超载核心",
+      "school": "机动",
+      "rarity": "rare",
+      "max": 2,
+      "description": "持续型技能时间 +25% / 层；瞬发效果不变",
+      "mods": {},
+      "hook": "overclock",
+      "checks": [
+        "skill duration, summon, layered leech and once-per-run revive execute without refresh grants",
+        "overclock extends successful timed skills and deployments, not instant or old item protection"
+      ]
+    },
+    {
+      "id": "pierce",
+      "name": "穿甲弹芯",
+      "school": "火力",
+      "rarity": "rare",
+      "max": 1,
+      "description": "普通枪弹额外穿透1个目标；固有贯穿枪保持原效果",
+      "mods": {},
+      "hook": "pierce",
+      "checks": [
+        "pierce adds exactly one contact; intrinsic piercing remains intrinsic"
+      ]
+    },
+    {
+      "id": "explosive",
+      "name": "爆裂弹头",
+      "school": "火力",
+      "rarity": "epic",
+      "max": 1,
+      "description": "命中触发 40 范围小爆炸（40% 伤害）",
+      "mods": {},
+      "hook": "explosive",
+      "checks": [
+        "burn poison frost and one-shot explosion affect real collision targets",
+        "small bullets explode for exactly40percent and Boss area still respects incoming mitigation"
+      ]
+    },
+    {
+      "id": "burn",
+      "name": "燃烧弹头",
+      "school": "火力",
+      "rarity": "rare",
+      "max": 1,
+      "description": "命中施加 3 秒灼烧（1/秒）",
+      "mods": {},
+      "hook": "burn",
+      "checks": [
+        "burn poison frost and one-shot explosion affect real collision targets"
+      ]
+    },
+    {
+      "id": "frost",
+      "name": "霜冻弹头",
+      "school": "火力",
+      "rarity": "rare",
+      "max": 1,
+      "description": "命中减速目标 1.2 秒",
+      "mods": {},
+      "hook": "frost",
+      "checks": [
+        "burn poison frost and one-shot explosion affect real collision targets"
+      ]
+    },
+    {
+      "id": "poison",
+      "name": "毒液弹头",
+      "school": "火力",
+      "rarity": "rare",
+      "max": 1,
+      "description": "命中施加 4 秒中毒（0.8/秒）",
+      "mods": {},
+      "hook": "poison",
+      "checks": [
+        "burn poison frost and one-shot explosion affect real collision targets"
+      ]
+    },
+    {
+      "id": "shieldstart",
+      "name": "预载护盾",
+      "school": "生存",
+      "rarity": "rare",
+      "max": 1,
+      "description": "每关开始获得 3 秒护盾",
+      "mods": {},
+      "hook": "shieldstart",
+      "checks": [
+        "shield thorns use finite cooldown and real enemy/Boss damage"
+      ]
+    },
+    {
+      "id": "revive",
+      "name": "涅槃协议",
+      "school": "生存",
+      "rarity": "legendary",
+      "max": 1,
+      "description": "本局一次濒死复苏（恢复 3 甲）",
+      "mods": {},
+      "hook": "revive",
+      "checks": [
+        "skill duration, summon, layered leech and once-per-run revive execute without refresh grants"
+      ]
+    },
+    {
+      "id": "armorconvert",
+      "name": "装甲转化",
+      "school": "生存",
+      "rarity": "epic",
+      "max": 1,
+      "description": "伤害 +30%，最大装甲 -2",
+      "mods": {
+        "power": 0.3,
+        "hp": -2
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "sniper",
+      "name": "远距校准",
+      "school": "火力",
+      "rarity": "rare",
+      "max": 2,
+      "description": "射弹离枪口至少160距离时，伤害 +12% / 层",
+      "mods": {},
+      "hook": "sniper",
+      "checks": [
+        "conditional low armor, distance, frenzy and standing precision change the matching event only"
+      ]
+    },
+    {
+      "id": "frenzy",
+      "name": "狂热",
+      "school": "火力",
+      "rarity": "rare",
+      "max": 2,
+      "description": "击杀后4秒攻击间隔 -7% / 层；再击杀刷新",
+      "mods": {},
+      "hook": "frenzy",
+      "checks": [
+        "conditional low armor, distance, frenzy and standing precision change the matching event only"
+      ]
+    },
+    {
+      "id": "lucky",
+      "name": "幸运协议",
+      "school": "资源",
+      "rarity": "rare",
+      "max": 1,
+      "description": "奖励词条稀有度权重提高",
+      "mods": {},
+      "hook": "lucky",
+      "checks": [
+        "rarity is category-first 50/30/15/5, capped pools renormalize, lucky changes weight"
+      ]
+    },
+    {
+      "id": "discount",
+      "name": "黑市折扣",
+      "school": "资源",
+      "rarity": "rare",
+      "max": 1,
+      "description": "局内商店价格 -20%",
+      "mods": {},
+      "hook": "discount",
+      "checks": [
+        "reroll immediate grant, discount, candidate reload and failed selection are atomic"
+      ]
+    },
+    {
+      "id": "reroll",
+      "name": "重掷核心",
+      "school": "资源",
+      "rarity": "rare",
+      "max": 1,
+      "description": "本局获得 1 次奖励重掷",
+      "mods": {},
+      "hook": "reroll",
+      "checks": [
+        "reroll immediate grant, discount, candidate reload and failed selection are atomic"
+      ]
+    },
+    {
+      "id": "jump",
+      "name": "气动跳跃",
+      "school": "机动",
+      "rarity": "common",
+      "max": 2,
+      "description": "起跳速度 +7% / 层",
+      "mods": {
+        "jump": 0.07
+      },
+      "hook": null,
+      "checks": [
+        "jump, near-miss charging and pickup attraction are distinct real frame effects"
+      ]
+    },
+    {
+      "id": "graze",
+      "name": "擦弹充能",
+      "school": "资源",
+      "rarity": "rare",
+      "max": 2,
+      "description": "敌弹从身边22距离掠过时 +2 能量 / 层；每弹一次，间隔0.25秒",
+      "mods": {},
+      "hook": "graze",
+      "checks": [
+        "jump, near-miss charging and pickup attraction are distinct real frame effects"
+      ]
+    },
+    {
+      "id": "guard",
+      "name": "格挡装甲",
+      "school": "近战召唤",
+      "rarity": "rare",
+      "max": 2,
+      "description": "最大装甲 +1、消弹能量 +1 / 层",
+      "mods": {
+        "hp": 1,
+        "parry": 1
+      },
+      "hook": null,
+      "checks": [
+        "passive fire, armor, movement, regeneration and kill-resource effects execute"
+      ]
+    },
+    {
+      "id": "precision",
+      "name": "精密射击",
+      "school": "火力",
+      "rarity": "rare",
+      "max": 2,
+      "description": "站定时暴击率 +8% / 层",
+      "mods": {},
+      "hook": "precision",
+      "checks": [
+        "conditional low armor, distance, frenzy and standing precision change the matching event only"
+      ]
+    },
+    {
+      "id": "scavenger",
+      "name": "拾荒者",
+      "school": "资源",
+      "rarity": "common",
+      "max": 2,
+      "description": "吸引40距离内的金币拾取物 / 层",
+      "mods": {
+        "magnet": 40
+      },
+      "hook": null,
+      "checks": [
+        "jump, near-miss charging and pickup attraction are distinct real frame effects"
+      ]
+    },
+    {
+      "id": "melee_focus",
+      "name": "近战专精",
+      "school": "近战召唤",
+      "rarity": "rare",
+      "max": 2,
+      "description": "近战范围 +4、近战伤害 +5% / 层",
+      "mods": {
+        "reach": 4,
+        "meleePower": 0.05
+      },
+      "hook": null,
+      "checks": [
+        "melee-only upgrades never raise gun damage; real parry feeds energy"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "one 40-ID owner, five schools and all stack caps and previews",
+      "ids": [],
+      "passed": true
+    },
+    {
+      "name": "passive fire, armor, movement, regeneration and kill-resource effects execute",
+      "ids": [
+        "power",
+        "haste",
+        "armor",
+        "speed",
+        "crit",
+        "energy",
+        "parry",
+        "repair",
+        "treasure",
+        "charge",
+        "glass",
+        "armorconvert",
+        "guard"
+      ],
+      "passed": true
+    },
+    {
+      "name": "melee-only upgrades never raise gun damage; real parry feeds energy",
+      "ids": [
+        "edge",
+        "melee_focus"
+      ],
+      "passed": true
+    },
+    {
+      "name": "last-round snapshot plus one multishot child consumes one round including spread weapons",
+      "ids": [
+        "lastshot",
+        "multishot"
+      ],
+      "passed": true
+    },
+    {
+      "name": "critical lethal projectile chains once; ordinary and derived kills do not",
+      "ids": [
+        "critchain"
+      ],
+      "passed": true
+    },
+    {
+      "name": "melee execution checks real lethal swing and includes Boss, never gun or derived kills",
+      "ids": [
+        "execute"
+      ],
+      "passed": true
+    },
+    {
+      "name": "shield thorns use finite cooldown and real enemy/Boss damage",
+      "ids": [
+        "thorns",
+        "shieldstart"
+      ],
+      "passed": true
+    },
+    {
+      "name": "burn poison frost and one-shot explosion affect real collision targets",
+      "ids": [
+        "burn",
+        "poison",
+        "frost",
+        "explosive"
+      ],
+      "passed": true
+    },
+    {
+      "name": "pierce adds exactly one contact; intrinsic piercing remains intrinsic",
+      "ids": [
+        "pierce"
+      ],
+      "passed": true
+    },
+    {
+      "name": "conditional low armor, distance, frenzy and standing precision change the matching event only",
+      "ids": [
+        "lowhp",
+        "sniper",
+        "frenzy",
+        "precision"
+      ],
+      "passed": true
+    },
+    {
+      "name": "jump, near-miss charging and pickup attraction are distinct real frame effects",
+      "ids": [
+        "jump",
+        "graze",
+        "scavenger"
+      ],
+      "passed": true
+    },
+    {
+      "name": "skill duration, summon, layered leech and once-per-run revive execute without refresh grants",
+      "ids": [
+        "overclock",
+        "companion",
+        "lifesteal",
+        "revive"
+      ],
+      "passed": true
+    },
+    {
+      "name": "rarity is category-first 50/30/15/5, capped pools renormalize, lucky changes weight",
+      "ids": [
+        "lucky"
+      ],
+      "passed": true
+    },
+    {
+      "name": "reroll immediate grant, discount, candidate reload and failed selection are atomic",
+      "ids": [
+        "discount",
+        "reroll"
+      ],
+      "passed": true
+    },
+    {
+      "name": "multishot keeps all48 firearms finite and owns each anchor flight/arming clock",
+      "ids": [
+        "multishot"
+      ],
+      "passed": true
+    },
+    {
+      "name": "overclock extends successful timed skills and deployments, not instant or old item protection",
+      "ids": [
+        "overclock"
+      ],
+      "passed": true
+    },
+    {
+      "name": "small bullets explode for exactly40percent and Boss area still respects incoming mitigation",
+      "ids": [
+        "explosive"
+      ],
+      "passed": true
+    },
+    {
+      "name": "marked melee targets retain direct lethal source; a derived finishing hit never resets execution",
+      "ids": [
+        "execute",
+        "critchain"
+      ],
+      "passed": true
+    },
+    {
+      "name": "all40 have executable evidence; malformed timers cannot poison saves and new runs clear builds",
+      "ids": [],
+      "passed": true
+    }
+  ]
+}

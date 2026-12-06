@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ash",
+    "seconds": 90.0,
+    "peak": 0.57894,
+    "rms": 0.08142,
+    "stereoDifferenceRMS": 0.08362,
+    "loopEndpointJump": 2.9600076231872663e-05
+  },
+  {
+    "id": "village",
+    "seconds": 88.0,
+    "peak": 0.54723,
+    "rms": 0.09223,
+    "stereoDifferenceRMS": 0.09679,
+    "loopEndpointJump": 6.943009066162631e-05
+  },
+  {
+    "id": "domains",
+    "seconds": 90.0,
+    "peak": 0.53733,
+    "rms": 0.09802,
+    "stereoDifferenceRMS": 0.1314,
+    "loopEndpointJump": 0.0007596714422106743
+  },
+  {
+    "id": "memory",
+    "seconds": 84.0,
+    "peak": 0.46353,
+    "rms": 0.07663,
+    "stereoDifferenceRMS": 0.0725,
+    "loopEndpointJump": 0.0004338966100476682
+  },
+  {
+    "id": "pursuit",
+    "seconds": 82.0,
+    "peak": 0.75382,
+    "rms": 0.09527,
+    "stereoDifferenceRMS": 0.11813,
+    "loopEndpointJump": 0.0004267907061148435
+  },
+  {
+    "id": "king1",
+    "seconds": 48.0,
+    "peak": 0.55203,
+    "rms": 0.08285,
+    "stereoDifferenceRMS": 0.10467,
+    "loopEndpointJump": 0.0001166723741334863
+  },
+  {
+    "id": "king2",
+    "seconds": 48.0,
+    "peak": 0.40174,
+    "rms": 0.08387,
+    "stereoDifferenceRMS": 0.10947,
+    "loopEndpointJump": 0.00023763562785461545
+  },
+  {
+    "id": "king3",
+    "seconds": 48.0,
+    "peak": 0.352,
+    "rms": 0.08275,
+    "stereoDifferenceRMS": 0.11292,
+    "loopEndpointJump": 0.00018188642570748925
+  },
+  {
+    "id": "embers",
+    "seconds": 90.0,
+    "peak": 0.51176,
+    "rms": 0.08081,
+    "stereoDifferenceRMS": 0.08834,
+    "loopEndpointJump": 3.1434821721632034e-05
+  },
+  {
+    "id": "sfx-stone",
+    "seconds": 0.9375,
+    "peak": 0.88594,
+    "rms": 0.09347,
+    "stereoDifferenceRMS": 0.0,
+    "loopEndpointJump": 0.028838003054261208
+  },
+  {
+    "id": "sfx-metal",
+    "seconds": 0.3564,
+    "peak": 0.88251,
+    "rms": 0.06616,
+    "stereoDifferenceRMS": 0.0,
+    "loopEndpointJump": 0.0235506109893322
+  },
+  {
+    "id": "sfx-glass",
+    "seconds": 0.2067,
+    "peak": 0.88575,
+    "rms": 0.08614,
+    "stereoDifferenceRMS": 0.0,
+    "loopEndpointJump": 0.025845186784863472
+  },
+  {
+    "id": "sfx-cloth",
+    "seconds": 0.1669,
+    "peak": 0.8826,
+    "rms": 0.06558,
+    "stereoDifferenceRMS": 0.0,
+    "loopEndpointJump": 0.00543521624058485
+  },
+  {
+    "id": "ambience-wind",
+    "seconds": 5.5593,
+    "peak": 0.19577,
+    "rms": 0.04177,
+    "stereoDifferenceRMS": 0.03513,
+    "loopEndpointJump": 0.0018120873719453812
+  },
+  {
+    "id": "ambience-sea",
+    "seconds": 3.6,
+    "peak": 0.35104,
+    "rms": 0.03675,
+    "stereoDifferenceRMS": 0.04935,
+    "loopEndpointJump": 0.006672568619251251
+  }
+]
