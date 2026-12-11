@@ -1,14 +1,15 @@
 # Vibe Coding 小游戏合集
 
-三个 AI 辅助开发的独立小游戏。克隆仓库或下载 ZIP 并解压，用 Chrome 或 Edge 打开对应的 HTML 即可离线游玩。
+四个 AI 辅助开发的独立小游戏。克隆仓库或下载 ZIP 并解压，用 Chrome 或 Edge 打开对应的 HTML 即可离线游玩。
 
 | 游戏 | 简介 | 游玩入口 | 项目说明 |
 | --- | --- | --- | --- |
 | 云顶远征 | 横版动作射击 RPG | [横版射击 Demo](cloudspire-expedition/outputs/横版射击Demo.html) | [项目说明](cloudspire-expedition/README.md) |
 | 神之殇 · 厄里昂：万家微火 | 史诗奇幻横版动作游戏 | [神之殇](the-demise-of-the-gods/神之殇.html) | [项目说明](the-demise-of-the-gods/README.md) |
 | 晴天以后 · 留一盏灯 · 漫游版 | 校园群像视觉小说 | [网页版](after-the-sunshine/成品/留一盏灯·漫游版（网页版）.html) · [安卓 APK](after-the-sunshine/成品/留一盏灯·漫游版.apk) | [项目说明](after-the-sunshine/README.md) |
+| 蚀线 · UMBRA STATION | 单人战术 FPS，含战役与无尽模式 | [游戏 HTML](umbra-station/umbra_station.html) | [项目说明](umbra-station/README.md) |
 
-各游戏的源码、素材和构建脚本位于对应目录。已有存档的玩家换目录前可以先在游戏内导出存档，再从新位置导入。
+各游戏的源码及相关文件位于对应目录。支持导出存档的游戏可在换目录前导出存档，再从新位置导入。
 
 ## 开发
 
