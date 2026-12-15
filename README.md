@@ -7,7 +7,7 @@
 | 云顶远征 | 横版动作射击 RPG | [横版射击 Demo](cloudspire-expedition/outputs/横版射击Demo.html) | [项目说明](cloudspire-expedition/README.md) |
 | 神之殇 · 厄里昂：万家微火 | 史诗奇幻横版动作游戏 | [神之殇](the-demise-of-the-gods/神之殇.html) | [项目说明](the-demise-of-the-gods/README.md) |
 | 晴天以后 · 留一盏灯 · 漫游版 | 校园群像视觉小说 | [网页版](after-the-sunshine/成品/留一盏灯·漫游版（网页版）.html) · [安卓 APK](after-the-sunshine/成品/留一盏灯·漫游版.apk) | [项目说明](after-the-sunshine/README.md) |
-| 蚀线 · UMBRA STATION | 单人战术 FPS，含战役与无尽模式 | [游戏 HTML](umbra-station/umbra_station.html) | [项目说明](umbra-station/README.md) |
+| 蚀线 · 自由行动 8.3 | 单人动作 FPS，可与三秒前的残影协作 | [游戏 HTML](umbra-station/umbra_station.html) | [项目说明](umbra-station/README.md) |
 
 各游戏的源码及相关文件位于对应目录。支持导出存档的游戏可在换目录前导出存档，再从新位置导入。
 
